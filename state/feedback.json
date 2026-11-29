@@ -1,55 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "698acba7a5c6868c": {
-   "title": "Infinity by Pacaso expands into France with luxury second-home exchange network",
-   "cat": "OWNERSHIP-MODEL",
-   "query": "\"co-ownership\" \"second home\" OR \"holiday home\" when:2d",
-   "lang": "en",
-   "date": "2026-10-29"
-  },
-  "1b0ca0d5d446a1c4": {
-   "title": "One in five luxury homes in Portugal sells in less than a month",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
-   "lang": "pt",
-   "date": "2026-10-29"
-  },
-  "6815057344bec025": {
-   "title": "Ara Més-Front Ampli puts housing and tourist overcrowding at centre of congressional candidacy",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-10-29"
-  },
-  "96f1cbdbc8b4f2aa": {
-   "title": "Moroccans top the list of foreigners most acquiring properties in Spain",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-10-29"
-  },
-  "6ae981ea55cbfc7e": {
-   "title": "Thousands of Portuguese protest outside parliament over housing crisis and rising rents",
-   "cat": "REGULATORY",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-10-29"
-  },
-  "74a7a9f68f463ea5": {
-   "title": "eXp to roll out new AI-powered platform to UK estate agents",
-   "cat": "CHANNEL",
-   "query": "[feed] property_industry_eye",
-   "lang": "en",
-   "date": "2026-10-29"
-  },
-  "6edd2ecef783f341": {
-   "title": "Borrowing costs in France highest in Europe",
-   "cat": "REGULATORY",
-   "query": "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d",
-   "lang": "ar",
-   "date": "2026-10-29"
-  },
   "44a15626442a5f8b": {
    "title": "Portugal Golden Visa Citizenship Timeline 2026: The New 10-Year Rule Explained",
    "cat": "REGULATORY",
@@ -1260,6 +1211,55 @@
    "query": "\"compradores estrangeiros\" casa Portugal when:2d",
    "lang": "pt",
    "date": "2026-11-28"
+  },
+  "3287cb1e580a0e2a": {
+   "title": "Golden Visa Routes Tighten As EU Urges Changes To Some Citizenship Programs",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-11-29"
+  },
+  "45dfcaa0db883d29": {
+   "title": "Buying a home can cost more than expected: the law allows claiming debts of up to three years prior against the new owner",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-11-29"
+  },
+  "e818a842cb0f001c": {
+   "title": "Spain elects new parliament, right awaits return to power",
+   "cat": "REGULATORY",
+   "query": "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-11-29"
+  },
+  "9d3c6357bf3b8d19": {
+   "title": "UK records first AI agent purchase using open-banking technology",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-11-29"
+  },
+  "35567347830559f5": {
+   "title": "Newsweek: American real estate loses appeal for foreign buyers",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-11-29"
+  },
+  "1b42699ce7ae64a2": {
+   "title": "43 interested on average per rental listing… why has finding an apartment become harder in Spain?",
+   "cat": "DEMAND-FLOW",
+   "query": "\"منصة عقارية\" أوروبا OR إسبانيا when:2d",
+   "lang": "ar",
+   "date": "2026-11-29"
+  },
+  "277ce6a2023720b4": {
+   "title": "Amancio Ortega buys Zara building in Lisbon for about 113 million dollars: largest retail deal in Portugal",
+   "cat": "DEMAND-FLOW",
+   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
+   "lang": "ar",
+   "date": "2026-11-29"
   }
  },
  "votes": {}

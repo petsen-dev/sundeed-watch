@@ -2,23 +2,23 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 53,
-  "last_seen": "2026-11-27",
-  "last_headline": "Portugal's Governing Parties Propose Stricter Golden Visa Fund Rules, New €250,000 Route"
+  "count": 54,
+  "last_seen": "2026-11-29",
+  "last_headline": "Golden Visa Routes Tighten As EU Urges Changes To Some Citizenship Programs"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
   "first_seen": "2026-08-25",
-  "count": 22,
-  "last_seen": "2026-11-28",
-  "last_headline": "Six apartments, one per floor, and 15 million euros investment: historic Lisbon building gets new life"
+  "count": 23,
+  "last_seen": "2026-11-29",
+  "last_headline": "Amancio Ortega buys Zara building in Lisbon for about 113 million dollars: largest retail deal in Portugal"
  },
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 47,
-  "last_seen": "2026-11-27",
-  "last_headline": "The hidden housing market in Zaragoza: 'The 60% of transactions I close never reach the portals'"
+  "count": 48,
+  "last_seen": "2026-11-29",
+  "last_headline": "UK records first AI agent purchase using open-banking technology"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -51,16 +51,16 @@
  "spain-rental-regulation": {
   "label": "Spain Rental Market Regulation",
   "first_seen": "2026-09-02",
-  "count": 29,
-  "last_seen": "2026-11-26",
-  "last_headline": "Millions of second homes and holiday lets across Spain face steep new tax hikes starting from December"
+  "count": 30,
+  "last_seen": "2026-11-29",
+  "last_headline": "43 interested on average per rental listing… why has finding an apartment become harder in Spain?"
  },
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
   "first_seen": "2026-09-04",
-  "count": 15,
-  "last_seen": "2026-11-26",
-  "last_headline": "Madrid, Lisbon and Barcelona among top 10 cities attracting international real estate investors in 2027"
+  "count": 16,
+  "last_seen": "2026-11-29",
+  "last_headline": "Newsweek: American real estate loses appeal for foreign buyers"
  },
  "portugal-rental-regulation": {
   "label": "Portugal Rental Market Reform",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 23,
-  "last_seen": "2026-11-26",
-  "last_headline": "Spain: Elections place building policies and rent restrictions in face of housing crisis"
+  "count": 24,
+  "last_seen": "2026-11-29",
+  "last_headline": "Spain elects new parliament, right awaits return to power"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -439,5 +439,12 @@
   "count": 2,
   "last_seen": "2026-11-26",
   "last_headline": "Spain ranks near the bottom for tax competitiveness, especially property taxes, and not much better for retirement"
+ },
+ "spain-property-debt-liability": {
+  "label": "Spain Pre-Existing Debt Liability for Buyers",
+  "first_seen": "2026-11-29",
+  "count": 1,
+  "last_seen": "2026-11-29",
+  "last_headline": "Buying a home can cost more than expected: the law allows claiming debts of up to three years prior against the new owner"
  }
 }

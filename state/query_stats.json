@@ -18,18 +18,18 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 108,
-  "items": 328,
-  "score_sum": 7546,
-  "mean_score": 23.0,
+  "runs": 109,
+  "items": 333,
+  "score_sum": 7591,
+  "mean_score": 22.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 98,
-  "items": 273,
-  "score_sum": 5210,
+  "runs": 99,
+  "items": 277,
+  "score_sum": 5290,
   "mean_score": 19.1,
   "up": 0,
   "down": 0,
@@ -45,10 +45,10 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 104,
-  "items": 509,
-  "score_sum": 4920,
-  "mean_score": 9.7,
+  "runs": 105,
+  "items": 513,
+  "score_sum": 4945,
+  "mean_score": 9.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -63,9 +63,9 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 111,
-  "items": 502,
-  "score_sum": 1899,
+  "runs": 112,
+  "items": 504,
+  "score_sum": 1904,
   "mean_score": 3.8,
   "up": 0,
   "down": 0,
@@ -81,19 +81,19 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 102,
-  "items": 300,
-  "score_sum": 10942,
-  "mean_score": 36.5,
+  "runs": 103,
+  "items": 305,
+  "score_sum": 11104,
+  "mean_score": 36.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d": {
-  "runs": 86,
-  "items": 228,
-  "score_sum": 7007,
-  "mean_score": 30.7,
+  "runs": 87,
+  "items": 229,
+  "score_sum": 7079,
+  "mean_score": 30.9,
   "up": 0,
   "down": 0,
   "split": 0
@@ -108,10 +108,10 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 105,
-  "items": 450,
-  "score_sum": 3532,
-  "mean_score": 7.8,
+  "runs": 106,
+  "items": 454,
+  "score_sum": 3622,
+  "mean_score": 8.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -126,9 +126,9 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 100,
-  "items": 323,
-  "score_sum": 2742,
+  "runs": 101,
+  "items": 327,
+  "score_sum": 2785,
   "mean_score": 8.5,
   "up": 0,
   "down": 0,
@@ -450,18 +450,18 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 100,
-  "items": 2495,
-  "score_sum": 2636,
+  "runs": 101,
+  "items": 2510,
+  "score_sum": 2686,
   "mean_score": 1.1,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 100,
-  "items": 3162,
-  "score_sum": 3200,
+  "runs": 101,
+  "items": 3199,
+  "score_sum": 3272,
   "mean_score": 1.0,
   "up": 0,
   "down": 0,
@@ -531,10 +531,10 @@
   "split": 0
  },
  "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d": {
-  "runs": 36,
-  "items": 48,
-  "score_sum": 1001,
-  "mean_score": 20.9,
+  "runs": 37,
+  "items": 49,
+  "score_sum": 1051,
+  "mean_score": 21.4,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,10 +567,10 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 46,
-  "items": 79,
-  "score_sum": 3091,
-  "mean_score": 39.1,
+  "runs": 47,
+  "items": 80,
+  "score_sum": 3106,
+  "mean_score": 38.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -621,10 +621,10 @@
   "split": 0
  },
  "\"منصة عقارية\" أوروبا OR إسبانيا when:2d": {
-  "runs": 11,
-  "items": 11,
-  "score_sum": 215,
-  "mean_score": 19.5,
+  "runs": 12,
+  "items": 12,
+  "score_sum": 283,
+  "mean_score": 23.6,
   "up": 0,
   "down": 0,
   "split": 0
