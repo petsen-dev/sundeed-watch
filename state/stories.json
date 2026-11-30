@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 54,
-  "last_seen": "2026-11-29",
-  "last_headline": "Golden Visa Routes Tighten As EU Urges Changes To Some Citizenship Programs"
+  "count": 55,
+  "last_seen": "2026-11-30",
+  "last_headline": "Greece Golden Visa 2026: Costs, Rules and the 2027 Tax Change"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 48,
-  "last_seen": "2026-11-29",
-  "last_headline": "UK records first AI agent purchase using open-banking technology"
+  "count": 49,
+  "last_seen": "2026-11-30",
+  "last_headline": "Are we buying agents and selling our profit?"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -51,9 +51,9 @@
  "spain-rental-regulation": {
   "label": "Spain Rental Market Regulation",
   "first_seen": "2026-09-02",
-  "count": 30,
-  "last_seen": "2026-11-29",
-  "last_headline": "43 interested on average per rental listing… why has finding an apartment become harder in Spain?"
+  "count": 31,
+  "last_seen": "2026-11-30",
+  "last_headline": "Possible repeal of current Housing Law and legal security: new government foundations"
  },
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
@@ -72,9 +72,9 @@
  "foreign-ownership-map": {
   "label": "Foreign Buyer Eligibility Map",
   "first_seen": "2026-09-06",
-  "count": 34,
-  "last_seen": "2026-11-23",
-  "last_headline": "Compromís calls for banning home purchases by non-residents in Marina Alta amid housing emergency"
+  "count": 35,
+  "last_seen": "2026-11-30",
+  "last_headline": "Turkish developer builds a Golden Visa village with 174 luxury homes in Halkidiki"
  },
  "greece-noneu-tax": {
   "label": "Greece Non-EU Buyer Transfer Tax",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 24,
-  "last_seen": "2026-11-29",
-  "last_headline": "Spain elects new parliament, right awaits return to power"
+  "count": 25,
+  "last_seen": "2026-11-30",
+  "last_headline": "Spanish 2026 election results end Sánchez's rule and pave way for conservative and far-right coalition"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 11,
-  "last_seen": "2026-11-26",
-  "last_headline": "Nazaré prepares first IMI cut in 10 years"
+  "count": 12,
+  "last_seen": "2026-11-30",
+  "last_headline": "Higher property taxes applied to more than 7,600 vacant properties"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -338,9 +338,9 @@
  "portugal-price-growth": {
   "label": "Portugal EU-Leading Price Growth",
   "first_seen": "2026-10-28",
-  "count": 5,
-  "last_seen": "2026-11-25",
-  "last_headline": "Lisbon rents rose 76% as house prices climbed 27%"
+  "count": 6,
+  "last_seen": "2026-11-30",
+  "last_headline": "Rise in house prices relative to income in 2025 was the largest in 25 years"
  },
  "portugal-2027-budget": {
   "label": "Portugal 2027 Budget Proposal",
@@ -380,16 +380,16 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 10,
-  "last_seen": "2026-11-28",
-  "last_headline": "ICAVI approves draft of Canary Islands Housing Plan 2026-2030"
+  "count": 11,
+  "last_seen": "2026-11-30",
+  "last_headline": "Calls grow for restrictions on non-resident property buyers as Canary Islands housing crisis deepens"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
   "first_seen": "2026-11-05",
-  "count": 2,
-  "last_seen": "2026-11-23",
-  "last_headline": "Second-home tax: what to check ahead of December 2026 deadline"
+  "count": 3,
+  "last_seen": "2026-11-30",
+  "last_headline": "Second Homes: How High Could Your Property Tax Rise with the 2027 Budget?"
  },
  "greece-crypto-tax": {
   "label": "Greece Crypto Tax Law",

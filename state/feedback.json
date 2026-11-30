@@ -1,55 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "44a15626442a5f8b": {
-   "title": "Portugal Golden Visa Citizenship Timeline 2026: The New 10-Year Rule Explained",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-10-30"
-  },
-  "6bedb6f296488259": {
-   "title": "Portugal's 2027 budget proposal: key tax, wage and pension changes",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-10-30"
-  },
-  "d78d56575d2e5692": {
-   "title": "Deco Proteste alerts that homeowners may be paying more IMI than they should",
-   "cat": "REGULATORY",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-10-30"
-  },
-  "412f2ab9b7ea87ca": {
-   "title": "One in five luxury homes in Portugal are sold within a month",
-   "cat": "DEMAND-FLOW",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-10-30"
-  },
-  "108b10f91d1da4d1": {
-   "title": "Strutt & Parker introduces AI-powered property search in website overhaul",
-   "cat": "CHANNEL",
-   "query": "[feed] property_industry_eye",
-   "lang": "en",
-   "date": "2026-10-30"
-  },
-  "e88169071b4e068a": {
-   "title": "The Sotogrande market is rising, but not accelerating: larger and more expensive houses are selling, not more houses",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores extranjeros\" vivienda intitle:datos OR intitle:sube when:2d",
-   "lang": "es",
-   "date": "2026-10-30"
-  },
-  "315fefa2b950b57d": {
-   "title": "Balearics to scrap regional property taxes for under-36s buying a first home",
-   "cat": "REGULATORY",
-   "query": "\"ITP\" OR \"impuesto de transmisiones\" Spain property when:2d",
-   "lang": "en",
-   "date": "2026-10-30"
-  },
   "d161fbee9496dde5": {
    "title": "Why Wealthy Investors Are Eyeing Italy's Golden Visa as Capital Flight Accelerates",
    "cat": "REGULATORY",
@@ -1260,6 +1211,69 @@
    "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
    "lang": "ar",
    "date": "2026-11-29"
+  },
+  "fa5a0ee484cd58c1": {
+   "title": "Spanish 2026 election results end Sánchez's rule and pave way for conservative and far-right coalition",
+   "cat": "REGULATORY",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-11-30"
+  },
+  "82422b3a69908e54": {
+   "title": "Possible repeal of current Housing Law and legal security: new government foundations",
+   "cat": "REGULATORY",
+   "query": "\"personal shopper inmobiliario\" when:2d",
+   "lang": "es",
+   "date": "2026-11-30"
+  },
+  "ec5fe7e78ef55658": {
+   "title": "Greece Golden Visa 2026: Costs, Rules and the 2027 Tax Change",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
+  },
+  "badda250627e2a14": {
+   "title": "Rise in house prices relative to income in 2025 was the largest in 25 years",
+   "cat": "DEMAND-FLOW",
+   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
+   "lang": "pt",
+   "date": "2026-11-30"
+  },
+  "324116899c4a3eff": {
+   "title": "Second Homes: How High Could Your Property Tax Rise with the 2027 Budget?",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
+  },
+  "6195c667c92d5692": {
+   "title": "Calls grow for restrictions on non-resident property buyers as Canary Islands housing crisis deepens",
+   "cat": "HEADLINE-GAP",
+   "query": "\"non-resident\" intitle:property Spain OR Portugal when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
+  },
+  "4ebb5d8c95af95a9": {
+   "title": "Higher property taxes applied to more than 7,600 vacant properties",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
+  },
+  "c2f7909aac362c9a": {
+   "title": "Are we buying agents and selling our profit?",
+   "cat": "COMMISSION-MODEL",
+   "query": "\"commission split\" estate agency when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
+  },
+  "c1bf2823e6ae147a": {
+   "title": "Turkish developer builds a Golden Visa village with 174 luxury homes in Halkidiki",
+   "cat": "OWNERSHIP-MODEL",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-11-30"
   }
  },
  "votes": {}
