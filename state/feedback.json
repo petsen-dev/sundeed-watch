@@ -1,41 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "d161fbee9496dde5": {
-   "title": "Why Wealthy Investors Are Eyeing Italy's Golden Visa as Capital Flight Accelerates",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-10-31"
-  },
-  "d96b465c885542e5": {
-   "title": "The super-rich are moving to Athens — what does that mean for everyone else?",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-10-31"
-  },
-  "de889df7558a1fff": {
-   "title": "Suspicions of manipulation in licensed transfers to acquire European property trouble the forex office",
-   "cat": "REGULATORY",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-10-31"
-  },
-  "cc59492d6f575974": {
-   "title": "Greek House Prices Rise 5.4% in Second Quarter of 2026",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-10-31"
-  },
-  "679772200e75abb7": {
-   "title": "Petition pointing path out of escalating property prices on way to parliament",
-   "cat": "HEADLINE-GAP",
-   "query": "[feed] portugal_resident",
-   "lang": "en",
-   "date": "2026-10-31"
-  },
   "0f4178fbb942530a": {
    "title": "Alfonso Cabello: \"Housing in the Canary Islands must be first for Canarians\"",
    "cat": "REGULATORY",
@@ -1274,6 +1239,48 @@
    "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
    "lang": "en",
    "date": "2026-11-30"
+  },
+  "c818a907092c7e84": {
+   "title": "What Spain's election result means for overseas property buyers",
+   "cat": "REGULATORY",
+   "query": "\"international buyers\" Portugal OR Italy property when:2d",
+   "lang": "en",
+   "date": "2026-12-01"
+  },
+  "a533f15b168d036d": {
+   "title": "Cascais approves IMI increase and reduction for first home and IRS reduction",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-01"
+  },
+  "153e160e75c65682": {
+   "title": "French Household-Waste Tax (TEOM) on an Empty Second Home: When an Owner Abroad Can Get It Removed or Refunded",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-01"
+  },
+  "16eaad590d1762fa": {
+   "title": "Non-resident property owners: 31 December is the deadline for your 2025 tax",
+   "cat": "REGULATORY",
+   "query": "\"non-resident\" intitle:property Spain OR Portugal when:2d",
+   "lang": "en",
+   "date": "2026-12-01"
+  },
+  "c6deb7bd2504fd01": {
+   "title": "Spanish house prices are still 31pc below their previous peak (in real terms)",
+   "cat": "DEMAND-FLOW",
+   "query": "[feed] spanish_property_insight",
+   "lang": "en",
+   "date": "2026-12-01"
+  },
+  "b16f4a0ce758bcd1": {
+   "title": "171.9 billion euros in European real estate investments: map of real estate investments",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-01"
   }
  },
  "votes": {}

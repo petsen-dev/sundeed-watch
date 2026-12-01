@@ -58,9 +58,9 @@
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
   "first_seen": "2026-09-04",
-  "count": 16,
-  "last_seen": "2026-11-29",
-  "last_headline": "Newsweek: American real estate loses appeal for foreign buyers"
+  "count": 17,
+  "last_seen": "2026-12-01",
+  "last_headline": "171.9 billion euros in European real estate investments: map of real estate investments"
  },
  "portugal-rental-regulation": {
   "label": "Portugal Rental Market Reform",
@@ -149,9 +149,9 @@
  "spain-market-slowdown": {
   "label": "Spain Housing Market Slowdown",
   "first_seen": "2026-09-26",
-  "count": 15,
-  "last_seen": "2026-11-22",
-  "last_headline": "Dils Lucas Fox 2027 market report: Slower sales but further price rises expected in Spain"
+  "count": 16,
+  "last_seen": "2026-12-01",
+  "last_headline": "Spanish house prices are still 31pc below their previous peak (in real terms)"
  },
  "catalonia-asbestos-cert": {
   "label": "Catalonia Asbestos Certificate",
@@ -198,9 +198,9 @@
  "spain-nonresident-tax-deadline": {
   "label": "Spain Non-Resident Tax Deadline",
   "first_seen": "2026-10-02",
-  "count": 5,
-  "last_seen": "2026-10-21",
-  "last_headline": "Own a home in Mallorca? Your Spanish tax return is due by 31 December"
+  "count": 6,
+  "last_seen": "2026-12-01",
+  "last_headline": "Non-resident property owners: 31 December is the deadline for your 2025 tax"
  },
  "india-outbound-wealth": {
   "label": "India Outbound Property Wealth",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 25,
-  "last_seen": "2026-11-30",
-  "last_headline": "Spanish 2026 election results end Sánchez's rule and pave way for conservative and far-right coalition"
+  "count": 26,
+  "last_seen": "2026-12-01",
+  "last_headline": "What Spain's election result means for overseas property buyers"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 12,
-  "last_seen": "2026-11-30",
-  "last_headline": "Higher property taxes applied to more than 7,600 vacant properties"
+  "count": 13,
+  "last_seen": "2026-12-01",
+  "last_headline": "Cascais approves IMI increase and reduction for first home and IRS reduction"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -387,9 +387,9 @@
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
   "first_seen": "2026-11-05",
-  "count": 3,
-  "last_seen": "2026-11-30",
-  "last_headline": "Second Homes: How High Could Your Property Tax Rise with the 2027 Budget?"
+  "count": 4,
+  "last_seen": "2026-12-01",
+  "last_headline": "French Household-Waste Tax (TEOM) on an Empty Second Home: When an Owner Abroad Can Get It Removed or Refunded"
  },
  "greece-crypto-tax": {
   "label": "Greece Crypto Tax Law",
