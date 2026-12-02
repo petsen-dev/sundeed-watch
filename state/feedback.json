@@ -1,20 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "0f4178fbb942530a": {
-   "title": "Alfonso Cabello: \"Housing in the Canary Islands must be first for Canarians\"",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-01"
-  },
-  "89c038d479c77aa3": {
-   "title": "المغاربة يتصدرون مُقتني العقارات في إسبانيا متقدمين على البريطانيين.. والجزائريون أكثر المشترين الأجانب في أليكانتي",
-   "cat": "OTHER",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-11-01"
-  },
   "9d5a39088b07c232": {
    "title": "Moroccans overtake the British and lead property buyers in Spain",
    "cat": "DEMAND-FLOW",
@@ -1281,6 +1267,13 @@
    "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
    "lang": "ar",
    "date": "2026-12-01"
+  },
+  "524dd85ca2ed28f2": {
+   "title": "Unsáin: 'Government change will restore legal certainty and investment to the housing market'",
+   "cat": "REGULATORY",
+   "query": "\"personal shopper inmobiliario\" when:2d",
+   "lang": "es",
+   "date": "2026-12-02"
   }
  },
  "votes": {}

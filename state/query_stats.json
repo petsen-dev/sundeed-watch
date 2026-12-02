@@ -9,9 +9,9 @@
   "split": 0
  },
  "\"compradores estrangeiros\" casa Portugal when:2d": {
-  "runs": 41,
-  "items": 77,
-  "score_sum": 3141,
+  "runs": 42,
+  "items": 78,
+  "score_sum": 3181,
   "mean_score": 40.8,
   "up": 0,
   "down": 0,
@@ -27,9 +27,9 @@
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 101,
-  "items": 286,
-  "score_sum": 5401,
+  "runs": 102,
+  "items": 287,
+  "score_sum": 5416,
   "mean_score": 18.9,
   "up": 0,
   "down": 0,
@@ -45,8 +45,8 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 107,
-  "items": 521,
+  "runs": 108,
+  "items": 522,
   "score_sum": 4991,
   "mean_score": 9.6,
   "up": 0,
@@ -63,9 +63,9 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 114,
-  "items": 525,
-  "score_sum": 2054,
+  "runs": 115,
+  "items": 527,
+  "score_sum": 2069,
   "mean_score": 3.9,
   "up": 0,
   "down": 0,
@@ -81,10 +81,10 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 105,
-  "items": 308,
+  "runs": 106,
+  "items": 309,
   "score_sum": 11139,
-  "mean_score": 36.2,
+  "mean_score": 36.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -108,8 +108,8 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 108,
-  "items": 466,
+  "runs": 109,
+  "items": 467,
   "score_sum": 3770,
   "mean_score": 8.1,
   "up": 0,
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 103,
-  "items": 2580,
+  "runs": 104,
+  "items": 2582,
   "score_sum": 2894,
   "mean_score": 1.1,
   "up": 0,
@@ -459,8 +459,8 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 103,
-  "items": 3253,
+  "runs": 104,
+  "items": 3257,
   "score_sum": 3382,
   "mean_score": 1.0,
   "up": 0,
@@ -576,10 +576,10 @@
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 36,
-  "items": 63,
+  "runs": 37,
+  "items": 64,
   "score_sum": 295,
-  "mean_score": 4.7,
+  "mean_score": 4.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -639,10 +639,10 @@
   "split": 0
  },
  "\"personal shopper inmobiliario\" when:2d": {
-  "runs": 36,
-  "items": 52,
-  "score_sum": 1849,
-  "mean_score": 35.6,
+  "runs": 37,
+  "items": 53,
+  "score_sum": 1884,
+  "mean_score": 35.5,
   "up": 0,
   "down": 0,
   "split": 0
