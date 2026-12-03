@@ -1,48 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "9d5a39088b07c232": {
-   "title": "Moroccans overtake the British and lead property buyers in Spain",
-   "cat": "DEMAND-FLOW",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-11-02"
-  },
-  "bb5658983b980ab0": {
-   "title": "Foreign buyers are pulling back from Spain's property market – but there are signs of a soft landing on the Costa del Sol, writes Mark Stucklin",
-   "cat": "DEMAND-FLOW",
-   "query": "\"non-resident purchases\" Spain when:2d",
-   "lang": "en",
-   "date": "2026-11-02"
-  },
-  "b609d4aceb538cc3": {
-   "title": "Portugal Golden Visa: the citizenship wait doubles from 5 to 10 years for non-EU investors",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-02"
-  },
-  "a0f2c0124a92048e": {
-   "title": "Wealthy Londoners Reshape the Athens Riviera as Greece Courts Non-Doms",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-11-02"
-  },
-  "f6f4c5a34dc445e7": {
-   "title": "Thousands of Portuguese protest in Lisbon against new rental law proposal",
-   "cat": "REGULATORY",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-11-02"
-  },
-  "fa04b98d1494848e": {
-   "title": "French Property Professionals Assess Potential Impact of 2027 Presidential Election on Buyers",
-   "cat": "REGULATORY",
-   "query": "\"property portal\" intitle:buyers when:2d",
-   "lang": "en",
-   "date": "2026-11-02"
-  },
   "9748c4458df6bcba": {
    "title": "France seeks to boost second home sales by cutting capital gains tax",
    "cat": "REGULATORY",
@@ -1274,6 +1232,20 @@
    "query": "\"personal shopper inmobiliario\" when:2d",
    "lang": "es",
    "date": "2026-12-02"
+  },
+  "c45483bfceae8ae6": {
+   "title": "Your money abroad is not beyond the state's eyes: how Germany reveals bank accounts and properties owned by its citizens and residents worldwide",
+   "cat": "REGULATORY",
+   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
+   "lang": "ar",
+   "date": "2026-12-03"
+  },
+  "167f2b765369d984": {
+   "title": "How Golden Visa fund eligibility is reshaped by Portugal's 1 May 2027 cut-off",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-03"
   }
  },
  "votes": {}

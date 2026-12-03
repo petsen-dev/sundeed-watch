@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 55,
-  "last_seen": "2026-11-30",
-  "last_headline": "Greece Golden Visa 2026: Costs, Rules and the 2027 Tax Change"
+  "count": 56,
+  "last_seen": "2026-12-03",
+  "last_headline": "How Golden Visa fund eligibility is reshaped by Portugal's 1 May 2027 cut-off"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -446,5 +446,12 @@
   "count": 1,
   "last_seen": "2026-11-29",
   "last_headline": "Buying a home can cost more than expected: the law allows claiming debts of up to three years prior against the new owner"
+ },
+ "germany-foreign-asset-disclosure": {
+  "label": "Germany Foreign Asset Disclosure",
+  "first_seen": "2026-12-03",
+  "count": 1,
+  "last_seen": "2026-12-03",
+  "last_headline": "Your money abroad is not beyond the state's eyes: how Germany reveals bank accounts and properties owned by its citizens and residents worldwide"
  }
 }
