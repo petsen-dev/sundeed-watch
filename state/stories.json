@@ -9,9 +9,9 @@
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
   "first_seen": "2026-08-25",
-  "count": 23,
-  "last_seen": "2026-11-29",
-  "last_headline": "Amancio Ortega buys Zara building in Lisbon for about 113 million dollars: largest retail deal in Portugal"
+  "count": 24,
+  "last_seen": "2026-12-04",
+  "last_headline": "Hotel investment in Portugal exceeds full-year 2025 total"
  },
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
@@ -198,9 +198,9 @@
  "spain-nonresident-tax-deadline": {
   "label": "Spain Non-Resident Tax Deadline",
   "first_seen": "2026-10-02",
-  "count": 6,
-  "last_seen": "2026-12-01",
-  "last_headline": "Non-resident property owners: 31 December is the deadline for your 2025 tax"
+  "count": 7,
+  "last_seen": "2026-12-04",
+  "last_headline": "Own a property in Spain? Two tax changes British homeowners should understand before 2027"
  },
  "india-outbound-wealth": {
   "label": "India Outbound Property Wealth",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 27,
-  "last_seen": "2026-12-02",
-  "last_headline": "Unsáin: 'Government change will restore legal certainty and investment to the housing market'"
+  "count": 28,
+  "last_seen": "2026-12-04",
+  "last_headline": "Additional taxes chase foreign property buyers in Spain as the right rises"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 13,
-  "last_seen": "2026-12-01",
-  "last_headline": "Cascais approves IMI increase and reduction for first home and IRS reduction"
+  "count": 14,
+  "last_seen": "2026-12-04",
+  "last_headline": "Cascais raises general IMI rate to 0.425% and maintains minimum on primary residence"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -338,16 +338,16 @@
  "portugal-price-growth": {
   "label": "Portugal EU-Leading Price Growth",
   "first_seen": "2026-10-28",
-  "count": 6,
-  "last_seen": "2026-11-30",
-  "last_headline": "Rise in house prices relative to income in 2025 was the largest in 25 years"
+  "count": 7,
+  "last_seen": "2026-12-04",
+  "last_headline": "Buying a home in Lisbon now takes 19 years of average take-home pay"
  },
  "portugal-2027-budget": {
   "label": "Portugal 2027 Budget Proposal",
   "first_seen": "2026-10-30",
-  "count": 2,
-  "last_seen": "2026-11-24",
-  "last_headline": "IMF calls for review of Portugal youth home-buying support"
+  "count": 3,
+  "last_seen": "2026-12-04",
+  "last_headline": "Portugal's 2027 State Budget Proposes Changes to Golden Visa Investment Options"
  },
  "capital-transfer-scrutiny": {
   "label": "Cross-Border Transfer Scrutiny",

@@ -1,55 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "9748c4458df6bcba": {
-   "title": "France seeks to boost second home sales by cutting capital gains tax",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-03"
-  },
-  "97719177ac6fc35e": {
-   "title": "French Property Professionals Assess Potential Impact of 2027 Presidential Election on Buyers",
-   "cat": "DEMAND-FLOW",
-   "query": "\"property portal\" intitle:buyers when:2d",
-   "lang": "en",
-   "date": "2026-11-03"
-  },
-  "50eea5cb1078b437": {
-   "title": "British and American buyers seek homes in Greece priced at €10,000 per square meter",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-11-03"
-  },
-  "3b4cd2f7bb016576": {
-   "title": "Algerians lead foreigners in property purchases in Alicante, Spain",
-   "cat": "DEMAND-FLOW",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-11-03"
-  },
-  "bedd677349cdc5eb": {
-   "title": "110 billion euros in liquidity available for real-estate investment in Europe despite transaction slowdown",
-   "cat": "OTHER",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-03"
-  },
-  "ac260ab9cbb2fde5": {
-   "title": "Portugal chosen as top destination for expatriates",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-03"
-  },
-  "eef5916a37d55d93": {
-   "title": "French Riviera House Hunting Introduces Online Resource to Help Americans Choose Where to Buy",
-   "cat": "CHANNEL",
-   "query": "\"American buyers\" Italy OR Portugal OR Spain property when:2d",
-   "lang": "en",
-   "date": "2026-11-03"
-  },
   "b613d043f501b79c": {
    "title": "\"I'm Moving to Portugal\" prepares leap into British market",
    "cat": "CHANNEL",
@@ -1246,6 +1197,48 @@
    "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
    "lang": "en",
    "date": "2026-12-03"
+  },
+  "6992809c7f052b8a": {
+   "title": "Additional taxes chase foreign property buyers in Spain as the right rises",
+   "cat": "REGULATORY",
+   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
+   "lang": "ar",
+   "date": "2026-12-04"
+  },
+  "9135757667a23c9f": {
+   "title": "Own a property in Spain? Two tax changes British homeowners should understand before 2027",
+   "cat": "REGULATORY",
+   "query": "\"non-resident\" intitle:property Spain OR Portugal when:2d",
+   "lang": "en",
+   "date": "2026-12-04"
+  },
+  "9e97e570b26a5d63": {
+   "title": "Cascais raises general IMI rate to 0.425% and maintains minimum on primary residence",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-04"
+  },
+  "b2539aa772aabf20": {
+   "title": "Portugal's 2027 State Budget Proposes Changes to Golden Visa Investment Options",
+   "cat": "HEADLINE-GAP",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-04"
+  },
+  "b93fd99f3508162e": {
+   "title": "Hotel investment in Portugal exceeds full-year 2025 total",
+   "cat": "DEMAND-FLOW",
+   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
+   "lang": "pt",
+   "date": "2026-12-04"
+  },
+  "6f33827100c7ebb8": {
+   "title": "Buying a home in Lisbon now takes 19 years of average take-home pay",
+   "cat": "DEMAND-FLOW",
+   "query": "\"international buyers\" Portugal OR Italy property when:2d",
+   "lang": "en",
+   "date": "2026-12-04"
   }
  },
  "votes": {}
