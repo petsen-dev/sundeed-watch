@@ -1,9 +1,9 @@
 {
  "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d": {
-  "runs": 58,
-  "items": 90,
-  "score_sum": 3625,
-  "mean_score": 40.3,
+  "runs": 59,
+  "items": 92,
+  "score_sum": 3700,
+  "mean_score": 40.2,
   "up": 0,
   "down": 0,
   "split": 0
@@ -18,35 +18,35 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 112,
-  "items": 345,
-  "score_sum": 7841,
+  "runs": 113,
+  "items": 349,
+  "score_sum": 7936,
   "mean_score": 22.7,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 103,
-  "items": 291,
-  "score_sum": 5446,
-  "mean_score": 18.7,
+  "runs": 104,
+  "items": 293,
+  "score_sum": 5511,
+  "mean_score": 18.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"international buyers\" Portugal OR Italy property when:2d": {
-  "runs": 93,
-  "items": 229,
-  "score_sum": 5922,
-  "mean_score": 25.9,
+  "runs": 94,
+  "items": 236,
+  "score_sum": 6191,
+  "mean_score": 26.2,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 110,
-  "items": 531,
+  "runs": 111,
+  "items": 534,
   "score_sum": 4996,
   "mean_score": 9.4,
   "up": 0,
@@ -54,19 +54,19 @@
   "split": 0
  },
  "مستثمرون سعوديون OR إماراتيون عقارات أوروبا when:2d": {
-  "runs": 37,
-  "items": 64,
-  "score_sum": 238,
-  "mean_score": 3.7,
+  "runs": 38,
+  "items": 65,
+  "score_sum": 258,
+  "mean_score": 4.0,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 117,
-  "items": 545,
+  "runs": 118,
+  "items": 551,
   "score_sum": 2119,
-  "mean_score": 3.9,
+  "mean_score": 3.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -81,44 +81,44 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 108,
-  "items": 314,
-  "score_sum": 11289,
-  "mean_score": 36.0,
+  "runs": 109,
+  "items": 317,
+  "score_sum": 11304,
+  "mean_score": 35.7,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d": {
-  "runs": 90,
-  "items": 238,
-  "score_sum": 7487,
-  "mean_score": 31.5,
+  "runs": 91,
+  "items": 240,
+  "score_sum": 7589,
+  "mean_score": 31.6,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"foreign buyer\" intitle:ban OR intitle:restriction property when:2d": {
-  "runs": 40,
-  "items": 60,
-  "score_sum": 611,
-  "mean_score": 10.2,
+  "runs": 41,
+  "items": 61,
+  "score_sum": 689,
+  "mean_score": 11.3,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 111,
-  "items": 478,
-  "score_sum": 3806,
-  "mean_score": 8.0,
+  "runs": 112,
+  "items": 482,
+  "score_sum": 3827,
+  "mean_score": 7.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "Prello OR Vivla OR MYNE OR Altacasa property when:2d": {
-  "runs": 59,
-  "items": 86,
+  "runs": 60,
+  "items": 87,
   "score_sum": 35,
   "mean_score": 0.4,
   "up": 0,
@@ -126,19 +126,19 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 105,
-  "items": 346,
-  "score_sum": 2921,
-  "mean_score": 8.4,
+  "runs": 106,
+  "items": 348,
+  "score_sum": 2971,
+  "mean_score": 8.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"commission split\" estate agency when:2d": {
-  "runs": 48,
-  "items": 52,
+  "runs": 49,
+  "items": 53,
   "score_sum": 414,
-  "mean_score": 8.0,
+  "mean_score": 7.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -180,9 +180,9 @@
   "split": 0
  },
  "[feed] property_industry_eye": {
-  "runs": 89,
-  "items": 967,
-  "score_sum": 8667,
+  "runs": 90,
+  "items": 970,
+  "score_sum": 8690,
   "mean_score": 9.0,
   "up": 0,
   "down": 0,
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 105,
-  "items": 2594,
+  "runs": 106,
+  "items": 2606,
   "score_sum": 2914,
   "mean_score": 1.1,
   "up": 0,
@@ -459,10 +459,10 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 106,
-  "items": 3287,
+  "runs": 107,
+  "items": 3307,
   "score_sum": 3467,
-  "mean_score": 1.1,
+  "mean_score": 1.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -477,10 +477,10 @@
   "split": 0
  },
  "\"NAR settlement\" buyer agency commission when:2d": {
-  "runs": 36,
-  "items": 46,
-  "score_sum": 603,
-  "mean_score": 13.1,
+  "runs": 37,
+  "items": 47,
+  "score_sum": 608,
+  "mean_score": 12.9,
   "up": 0,
   "down": 0,
   "split": 0
@@ -522,10 +522,10 @@
   "split": 0
  },
  "\"property portal\" intitle:buyers when:2d": {
-  "runs": 24,
-  "items": 25,
-  "score_sum": 500,
-  "mean_score": 20.0,
+  "runs": 25,
+  "items": 26,
+  "score_sum": 565,
+  "mean_score": 21.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -540,19 +540,19 @@
   "split": 0
  },
  "[feed] spanish_property_insight": {
-  "runs": 33,
-  "items": 48,
-  "score_sum": 1964,
-  "mean_score": 40.9,
+  "runs": 34,
+  "items": 49,
+  "score_sum": 1999,
+  "mean_score": 40.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:IMT OR intitle:IMI alteração imóveis when:2d": {
-  "runs": 49,
-  "items": 87,
-  "score_sum": 3856,
-  "mean_score": 44.3,
+  "runs": 50,
+  "items": 89,
+  "score_sum": 3978,
+  "mean_score": 44.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,10 +567,10 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 51,
-  "items": 87,
-  "score_sum": 3306,
-  "mean_score": 38.0,
+  "runs": 52,
+  "items": 92,
+  "score_sum": 3466,
+  "mean_score": 37.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -612,10 +612,10 @@
   "split": 0
  },
  "site:alarabiya.net \"الإقامة الذهبية\" OR \"شراء عقار\" when:2d": {
-  "runs": 13,
-  "items": 16,
+  "runs": 14,
+  "items": 17,
   "score_sum": 177,
-  "mean_score": 11.1,
+  "mean_score": 10.4,
   "up": 0,
   "down": 0,
   "split": 0
@@ -639,9 +639,9 @@
   "split": 0
  },
  "\"personal shopper inmobiliario\" when:2d": {
-  "runs": 39,
-  "items": 55,
-  "score_sum": 1969,
+  "runs": 40,
+  "items": 56,
+  "score_sum": 2004,
   "mean_score": 35.8,
   "up": 0,
   "down": 0,
