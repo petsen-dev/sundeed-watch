@@ -51,16 +51,16 @@
  "spain-rental-regulation": {
   "label": "Spain Rental Market Regulation",
   "first_seen": "2026-09-02",
-  "count": 31,
-  "last_seen": "2026-11-30",
-  "last_headline": "Possible repeal of current Housing Law and legal security: new government foundations"
+  "count": 32,
+  "last_seen": "2026-12-06",
+  "last_headline": "Expected changes in housing and rental laws in Spain.. Here are the main measures Sánchez intends to take in his first 100 days in office"
  },
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
   "first_seen": "2026-09-04",
-  "count": 17,
-  "last_seen": "2026-12-01",
-  "last_headline": "171.9 billion euros in European real estate investments: map of real estate investments"
+  "count": 18,
+  "last_seen": "2026-12-06",
+  "last_headline": "Americans Moving to Europe: 2025 Permits by Country"
  },
  "portugal-rental-regulation": {
   "label": "Portugal Rental Market Reform",
@@ -149,9 +149,9 @@
  "spain-market-slowdown": {
   "label": "Spain Housing Market Slowdown",
   "first_seen": "2026-09-26",
-  "count": 17,
-  "last_seen": "2026-12-05",
-  "last_headline": "Spain's foreign property market cools as overseas buyers pay record prices"
+  "count": 18,
+  "last_seen": "2026-12-06",
+  "last_headline": "Spanish property boom, but no bubble, says Bank of Spain"
  },
  "catalonia-asbestos-cert": {
   "label": "Catalonia Asbestos Certificate",
@@ -380,9 +380,9 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 11,
-  "last_seen": "2026-11-30",
-  "last_headline": "Calls grow for restrictions on non-resident property buyers as Canary Islands housing crisis deepens"
+  "count": 12,
+  "last_seen": "2026-12-06",
+  "last_headline": "Buying property in the Canary Islands without residing in Spain: requirements and financing"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",

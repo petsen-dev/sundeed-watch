@@ -18,19 +18,19 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 113,
-  "items": 349,
-  "score_sum": 7936,
-  "mean_score": 22.7,
+  "runs": 114,
+  "items": 352,
+  "score_sum": 8056,
+  "mean_score": 22.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 104,
-  "items": 293,
-  "score_sum": 5511,
-  "mean_score": 18.8,
+  "runs": 105,
+  "items": 295,
+  "score_sum": 5521,
+  "mean_score": 18.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -45,9 +45,9 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 111,
-  "items": 534,
-  "score_sum": 4996,
+  "runs": 112,
+  "items": 536,
+  "score_sum": 5021,
   "mean_score": 9.4,
   "up": 0,
   "down": 0,
@@ -63,8 +63,8 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 118,
-  "items": 551,
+  "runs": 119,
+  "items": 552,
   "score_sum": 2119,
   "mean_score": 3.8,
   "up": 0,
@@ -81,19 +81,19 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 109,
-  "items": 317,
-  "score_sum": 11304,
-  "mean_score": 35.7,
+  "runs": 110,
+  "items": 318,
+  "score_sum": 11376,
+  "mean_score": 35.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d": {
-  "runs": 91,
-  "items": 240,
+  "runs": 92,
+  "items": 242,
   "score_sum": 7589,
-  "mean_score": 31.6,
+  "mean_score": 31.4,
   "up": 0,
   "down": 0,
   "split": 0
@@ -108,17 +108,17 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 112,
-  "items": 482,
-  "score_sum": 3827,
+  "runs": 113,
+  "items": 485,
+  "score_sum": 3852,
   "mean_score": 7.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "Prello OR Vivla OR MYNE OR Altacasa property when:2d": {
-  "runs": 60,
-  "items": 87,
+  "runs": 61,
+  "items": 88,
   "score_sum": 35,
   "mean_score": 0.4,
   "up": 0,
@@ -126,19 +126,19 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 106,
-  "items": 348,
-  "score_sum": 2971,
-  "mean_score": 8.5,
+  "runs": 107,
+  "items": 349,
+  "score_sum": 2986,
+  "mean_score": 8.6,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"commission split\" estate agency when:2d": {
-  "runs": 49,
-  "items": 53,
+  "runs": 50,
+  "items": 54,
   "score_sum": 414,
-  "mean_score": 7.8,
+  "mean_score": 7.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 106,
-  "items": 2606,
+  "runs": 107,
+  "items": 2618,
   "score_sum": 2914,
   "mean_score": 1.1,
   "up": 0,
@@ -459,9 +459,9 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 107,
-  "items": 3307,
-  "score_sum": 3467,
+  "runs": 108,
+  "items": 3327,
+  "score_sum": 3472,
   "mean_score": 1.0,
   "up": 0,
   "down": 0,
@@ -540,10 +540,10 @@
   "split": 0
  },
  "[feed] spanish_property_insight": {
-  "runs": 34,
-  "items": 49,
-  "score_sum": 1999,
-  "mean_score": 40.8,
+  "runs": 35,
+  "items": 50,
+  "score_sum": 2019,
+  "mean_score": 40.4,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,19 +567,19 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 52,
-  "items": 92,
-  "score_sum": 3466,
-  "mean_score": 37.7,
+  "runs": 53,
+  "items": 94,
+  "score_sum": 3516,
+  "mean_score": 37.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 39,
-  "items": 66,
-  "score_sum": 295,
-  "mean_score": 4.5,
+  "runs": 40,
+  "items": 67,
+  "score_sum": 330,
+  "mean_score": 4.9,
   "up": 0,
   "down": 0,
   "split": 0
@@ -612,10 +612,10 @@
   "split": 0
  },
  "site:alarabiya.net \"الإقامة الذهبية\" OR \"شراء عقار\" when:2d": {
-  "runs": 14,
-  "items": 17,
+  "runs": 15,
+  "items": 19,
   "score_sum": 177,
-  "mean_score": 10.4,
+  "mean_score": 9.3,
   "up": 0,
   "down": 0,
   "split": 0
