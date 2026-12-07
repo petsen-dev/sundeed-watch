@@ -1,34 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "a630d122c07339ac": {
-   "title": "Progressive candidacy for Senate wants to restrict home purchases in Ibiza to non-residents",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-06"
-  },
-  "5d6c602c8ed5422e": {
-   "title": "Europe gets the thumbs up from global investors - flow",
-   "cat": "DEMAND-FLOW",
-   "query": "\"cross-border\" property buyers Europe when:2d",
-   "lang": "en",
-   "date": "2026-11-06"
-  },
-  "78c39fa20444aadf": {
-   "title": "The rental business moves: profitability flees Madrid and Barcelona, takes refuge in small cities",
-   "cat": "DEMAND-FLOW",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-06"
-  },
-  "09496d74b5b099f8": {
-   "title": "Propy to Release AI Agent Avery 2.0 on November 18th",
-   "cat": "CHANNEL",
-   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
-   "lang": "en",
-   "date": "2026-11-06"
-  },
   "caeb551fdb3a0dcf": {
    "title": "Barcelona opens door to restricting short-term rental while contracts fall 40.5% in Catalonia",
    "cat": "REGULATORY",
@@ -1225,6 +1197,62 @@
    "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
    "lang": "en",
    "date": "2026-12-06"
+  },
+  "306c6a299a1da2cc": {
+   "title": "Confirmed in Spain's Official Gazette: the tax on owning a second home changes in January, up for some, down for others",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-07"
+  },
+  "98424ff7ab020064": {
+   "title": "Vehlo hints at broad changes in Spain's housing and rental laws.. Measures expected to affect landlords, tenants and Moroccan diaspora",
+   "cat": "REGULATORY",
+   "query": "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d",
+   "lang": "ar",
+   "date": "2026-12-07"
+  },
+  "72c99bcaba8963c8": {
+   "title": "Housing prices in Portugal increased 60% in four years",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-07"
+  },
+  "3bb834a9fab7067e": {
+   "title": "Housing price rises nearly 12% during third quarter",
+   "cat": "DEMAND-FLOW",
+   "query": "\"personal shopper inmobiliario\" when:2d",
+   "lang": "es",
+   "date": "2026-12-07"
+  },
+  "01599e6c043b6d8e": {
+   "title": "Turkish Golden Visa Permits in Greece Almost Double in a Year",
+   "cat": "DEMAND-FLOW",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-07"
+  },
+  "16c1f638c546f746": {
+   "title": "Portugal considers €5 ceiling on tourist taxes in municipal finance overhaul",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-07"
+  },
+  "b65356577a9b9ee0": {
+   "title": "Investor confidence in eurozone falls for third consecutive month",
+   "cat": "DEMAND-FLOW",
+   "query": "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-07"
+  },
+  "930d8586faf3f2a7": {
+   "title": "Mansion tax plans hit fresh obstacle as councils warn over deadline",
+   "cat": "HEADLINE-GAP",
+   "query": "[feed] property_industry_eye",
+   "lang": "en",
+   "date": "2026-12-07"
   }
  },
  "votes": {}

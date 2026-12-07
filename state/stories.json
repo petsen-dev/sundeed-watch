@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 57,
-  "last_seen": "2026-12-05",
-  "last_headline": "Portugal Wants Golden Visa Money to Build Companies. Investors Should Welcome the Question It Asks"
+  "count": 58,
+  "last_seen": "2026-12-07",
+  "last_headline": "Turkish Golden Visa Permits in Greece Almost Double in a Year"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -23,9 +23,9 @@
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
   "first_seen": "2026-08-25",
-  "count": 22,
-  "last_seen": "2026-11-25",
-  "last_headline": "Double council tax removing second homes in some areas"
+  "count": 23,
+  "last_seen": "2026-12-07",
+  "last_headline": "Mansion tax plans hit fresh obstacle as councils warn over deadline"
  },
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
@@ -51,16 +51,16 @@
  "spain-rental-regulation": {
   "label": "Spain Rental Market Regulation",
   "first_seen": "2026-09-02",
-  "count": 32,
-  "last_seen": "2026-12-06",
-  "last_headline": "Expected changes in housing and rental laws in Spain.. Here are the main measures Sánchez intends to take in his first 100 days in office"
+  "count": 33,
+  "last_seen": "2026-12-07",
+  "last_headline": "Vehlo hints at broad changes in Spain's housing and rental laws.. Measures expected to affect landlords, tenants and Moroccan diaspora"
  },
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
   "first_seen": "2026-09-04",
-  "count": 18,
-  "last_seen": "2026-12-06",
-  "last_headline": "Americans Moving to Europe: 2025 Permits by Country"
+  "count": 19,
+  "last_seen": "2026-12-07",
+  "last_headline": "Investor confidence in eurozone falls for third consecutive month"
  },
  "portugal-rental-regulation": {
   "label": "Portugal Rental Market Reform",
@@ -149,9 +149,9 @@
  "spain-market-slowdown": {
   "label": "Spain Housing Market Slowdown",
   "first_seen": "2026-09-26",
-  "count": 18,
-  "last_seen": "2026-12-06",
-  "last_headline": "Spanish property boom, but no bubble, says Bank of Spain"
+  "count": 19,
+  "last_seen": "2026-12-07",
+  "last_headline": "Housing price rises nearly 12% during third quarter"
  },
  "catalonia-asbestos-cert": {
   "label": "Catalonia Asbestos Certificate",
@@ -338,16 +338,16 @@
  "portugal-price-growth": {
   "label": "Portugal EU-Leading Price Growth",
   "first_seen": "2026-10-28",
-  "count": 7,
-  "last_seen": "2026-12-04",
-  "last_headline": "Buying a home in Lisbon now takes 19 years of average take-home pay"
+  "count": 8,
+  "last_seen": "2026-12-07",
+  "last_headline": "Housing prices in Portugal increased 60% in four years"
  },
  "portugal-2027-budget": {
   "label": "Portugal 2027 Budget Proposal",
   "first_seen": "2026-10-30",
-  "count": 3,
-  "last_seen": "2026-12-04",
-  "last_headline": "Portugal's 2027 State Budget Proposes Changes to Golden Visa Investment Options"
+  "count": 4,
+  "last_seen": "2026-12-07",
+  "last_headline": "Portugal considers €5 ceiling on tourist taxes in municipal finance overhaul"
  },
  "capital-transfer-scrutiny": {
   "label": "Cross-Border Transfer Scrutiny",
@@ -453,5 +453,12 @@
   "count": 1,
   "last_seen": "2026-12-03",
   "last_headline": "Your money abroad is not beyond the state's eyes: how Germany reveals bank accounts and properties owned by its citizens and residents worldwide"
+ },
+ "spain-second-home-tax-2027": {
+  "label": "Spain Second-Home Tax Change 2027",
+  "first_seen": "2026-12-07",
+  "count": 1,
+  "last_seen": "2026-12-07",
+  "last_headline": "Confirmed in Spain's Official Gazette: the tax on owning a second home changes in January, up for some, down for others"
  }
 }
