@@ -37,9 +37,9 @@
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
   "first_seen": "2026-08-28",
-  "count": 17,
-  "last_seen": "2026-11-24",
-  "last_headline": "Portugal approves tax relief for second-home sales"
+  "count": 18,
+  "last_seen": "2026-12-08",
+  "last_headline": "Changing jobs far from home does not lose Young IMT exemption, Government clarifies"
  },
  "ecb-rate-outlook": {
   "label": "ECB Rate Trajectory",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 29,
-  "last_seen": "2026-12-05",
-  "last_headline": "Spain's General Election result: All change, but not just yet"
+  "count": 30,
+  "last_seen": "2026-12-08",
+  "last_headline": "Concerns Moroccans in Spain.. Sánchez will ratify three new laws on housing and rental during first 100 days"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -460,5 +460,12 @@
   "count": 1,
   "last_seen": "2026-12-07",
   "last_headline": "Confirmed in Spain's Official Gazette: the tax on owning a second home changes in January, up for some, down for others"
+ },
+ "eu-second-country-permit": {
+  "label": "EU Second-Country Residence Permit",
+  "first_seen": "2026-12-08",
+  "count": 1,
+  "last_seen": "2026-12-08",
+  "last_headline": "The Overlooked EU Permit That Lets You Move to a Second Country"
  }
 }

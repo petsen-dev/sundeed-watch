@@ -1,41 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "caeb551fdb3a0dcf": {
-   "title": "Barcelona opens door to restricting short-term rental while contracts fall 40.5% in Catalonia",
-   "cat": "REGULATORY",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-07"
-  },
-  "716f7bb2e50a2ca6": {
-   "title": "Juanjo Ferrer proposes limiting home purchase to non-residents and rejects expanding Ibiza airport",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-07"
-  },
-  "367a75098cd53135": {
-   "title": "Portugal to prioritise Golden Visa applications in 2027",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-07"
-  },
-  "a1c5d60122ecb343": {
-   "title": "Foreigners buy 16% of homes in Spain as prices reach all-time highs",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-07"
-  },
-  "20422c8ff14bb034": {
-   "title": "Barcelona rent controls: Prices under control, tenants locked out",
-   "cat": "REGULATORY",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-07"
-  },
   "af887e40e66619a2": {
    "title": "Spanish mortgage demand suffers sharpest decline in three years",
    "cat": "DEMAND-FLOW",
@@ -1253,6 +1218,27 @@
    "query": "[feed] property_industry_eye",
    "lang": "en",
    "date": "2026-12-07"
+  },
+  "fbe48cfe2922c01c": {
+   "title": "The Overlooked EU Permit That Lets You Move to a Second Country",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-08"
+  },
+  "088443dfa7cb564a": {
+   "title": "Changing jobs far from home does not lose Young IMT exemption, Government clarifies",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-08"
+  },
+  "93dd3555740d52ab": {
+   "title": "Concerns Moroccans in Spain.. Sánchez will ratify three new laws on housing and rental during first 100 days",
+   "cat": "REGULATORY",
+   "query": "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d",
+   "lang": "ar",
+   "date": "2026-12-08"
   }
  },
  "votes": {}
