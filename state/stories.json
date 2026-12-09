@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 58,
-  "last_seen": "2026-12-07",
-  "last_headline": "Turkish Golden Visa Permits in Greece Almost Double in a Year"
+  "count": 59,
+  "last_seen": "2026-12-09",
+  "last_headline": "From Spain to Greece: Southern Europe Rethinks Property-Based Golden Visas Over Housing Affordability Concerns"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 49,
-  "last_seen": "2026-11-30",
-  "last_headline": "Are we buying agents and selling our profit?"
+  "count": 50,
+  "last_seen": "2026-12-09",
+  "last_headline": "OpenAI Brings ChatGPT to Real Estate With AI-Powered Staging and Closing Tools"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -30,16 +30,16 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 38,
-  "last_seen": "2026-11-27",
-  "last_headline": "Foreigners now sign 16% of home purchases: what banks demand from them for mortgages"
+  "count": 39,
+  "last_seen": "2026-12-09",
+  "last_headline": "Foreign demand for housing in Spain: moderation and diversification"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
   "first_seen": "2026-08-28",
-  "count": 18,
-  "last_seen": "2026-12-08",
-  "last_headline": "Changing jobs far from home does not lose Young IMT exemption, Government clarifies"
+  "count": 19,
+  "last_seen": "2026-12-09",
+  "last_headline": "Young people maintain IMT exemption if they relocate for work over 100 km"
  },
  "ecb-rate-outlook": {
   "label": "ECB Rate Trajectory",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 30,
-  "last_seen": "2026-12-08",
-  "last_headline": "Concerns Moroccans in Spain.. Sánchez will ratify three new laws on housing and rental during first 100 days"
+  "count": 31,
+  "last_seen": "2026-12-09",
+  "last_headline": "Concerns Moroccans in Spain.. Feijóo will ratify three new housing and rental laws within first 100 days"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -338,9 +338,9 @@
  "portugal-price-growth": {
   "label": "Portugal EU-Leading Price Growth",
   "first_seen": "2026-10-28",
-  "count": 8,
-  "last_seen": "2026-12-07",
-  "last_headline": "Housing prices in Portugal increased 60% in four years"
+  "count": 9,
+  "last_seen": "2026-12-09",
+  "last_headline": "European property prices rise 4.9%.. Portugal and Spain lead hottest markets"
  },
  "portugal-2027-budget": {
   "label": "Portugal 2027 Budget Proposal",
@@ -387,9 +387,9 @@
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
   "first_seen": "2026-11-05",
-  "count": 4,
-  "last_seen": "2026-12-01",
-  "last_headline": "French Household-Waste Tax (TEOM) on an Empty Second Home: When an Owner Abroad Can Get It Removed or Refunded"
+  "count": 5,
+  "last_seen": "2026-12-09",
+  "last_headline": "Tax revenue from second homes in France down 10%"
  },
  "greece-crypto-tax": {
   "label": "Greece Crypto Tax Law",

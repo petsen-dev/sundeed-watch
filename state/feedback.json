@@ -1,34 +1,6 @@
 {
  "offset": 576377887,
  "sent": {
-  "af887e40e66619a2": {
-   "title": "Spanish mortgage demand suffers sharpest decline in three years",
-   "cat": "DEMAND-FLOW",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-08"
-  },
-  "5df5f4ff7ff99f3d": {
-   "title": "Sierra Rockwell used ChatGPT for 1 in 5 buyers in False Advertising Ai Home Listings",
-   "cat": "CHANNEL",
-   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
-   "lang": "en",
-   "date": "2026-11-08"
-  },
-  "62e9e6f27fe70db5": {
-   "title": "Golden Visa and Citizenship by Investment Processing Times",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-08"
-  },
-  "855b783f9b3e4b51": {
-   "title": "Greece Crypto Tax Law Passes With 10% Rate on Gains",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-08"
-  },
   "85be6ba112f08974": {
    "title": "Foreign Buyers Drive Luxury Boom on Athens Riviera",
    "cat": "DEMAND-FLOW",
@@ -1239,6 +1211,55 @@
    "query": "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d",
    "lang": "ar",
    "date": "2026-12-08"
+  },
+  "d78497acbcfa34fa": {
+   "title": "Concerns Moroccans in Spain.. Feijóo will ratify three new housing and rental laws within first 100 days",
+   "cat": "REGULATORY",
+   "query": "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d",
+   "lang": "ar",
+   "date": "2026-12-09"
+  },
+  "2b700f6d0905b47e": {
+   "title": "From Spain to Greece: Southern Europe Rethinks Property-Based Golden Visas Over Housing Affordability Concerns",
+   "cat": "REGULATORY",
+   "query": "\"international buyers\" Portugal OR Italy property when:2d",
+   "lang": "en",
+   "date": "2026-12-09"
+  },
+  "0b2d6e7192c0c47f": {
+   "title": "OpenAI Brings ChatGPT to Real Estate With AI-Powered Staging and Closing Tools",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-09"
+  },
+  "400179fc78a27fbc": {
+   "title": "Tax revenue from second homes in France down 10%",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-09"
+  },
+  "853a627d4ac27cd5": {
+   "title": "Foreign demand for housing in Spain: moderation and diversification",
+   "cat": "DEMAND-FLOW",
+   "query": "\"American buyers\" Italy OR Portugal OR Spain property when:2d",
+   "lang": "en",
+   "date": "2026-12-09"
+  },
+  "7c87655645e4671d": {
+   "title": "European property prices rise 4.9%.. Portugal and Spain lead hottest markets",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-09"
+  },
+  "41f94148949848e7": {
+   "title": "Young people maintain IMT exemption if they relocate for work over 100 km",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-09"
   }
  },
  "votes": {}
