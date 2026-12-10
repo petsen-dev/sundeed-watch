@@ -8,27 +8,6 @@
    "lang": "en",
    "date": "2026-11-16"
   },
-  "e08c6ddbc06490bd": {
-   "title": "House-Hunters Misled by AI-Generated Property Photos on Rightmove, With Complaints of False Advertising",
-   "cat": "CHANNEL",
-   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
-   "lang": "en",
-   "date": "2026-11-09"
-  },
-  "961869d77ec49e30": {
-   "title": "Ada Colau proposes 10% tax on large property owners in Palma",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-09"
-  },
-  "ea107b134548a78f": {
-   "title": "Bought a house with Young IMT exemption? A job change may force you to repay the tax benefit",
-   "cat": "REGULATORY",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-09"
-  },
   "f24852f3183d94c2": {
    "title": "Portugal's Governing Parties Propose Tighter Golden Visa Fund Rules, New €250,000 Social Route",
    "cat": "REGULATORY",
@@ -1260,6 +1239,20 @@
    "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
    "lang": "pt",
    "date": "2026-12-09"
+  },
+  "0afddb1b5353d33e": {
+   "title": "OpenAI Launches Real Estate Agent Plugin for ChatGPT, Auto-Generates Client-Dedicated Sites",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-10"
+  },
+  "eb802d2b62a6a231": {
+   "title": "Real estate prices in Europe rise 4.9%.. Portugal and Spain at the forefront of the hottest markets",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-10"
   }
  },
  "votes": {}

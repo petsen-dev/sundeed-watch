@@ -18,8 +18,8 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 115,
-  "items": 357,
+  "runs": 116,
+  "items": 358,
   "score_sum": 8148,
   "mean_score": 22.8,
   "up": 0,
@@ -27,28 +27,28 @@
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 107,
-  "items": 304,
-  "score_sum": 5631,
+  "runs": 108,
+  "items": 307,
+  "score_sum": 5681,
   "mean_score": 18.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"international buyers\" Portugal OR Italy property when:2d": {
-  "runs": 97,
-  "items": 240,
-  "score_sum": 6381,
-  "mean_score": 26.6,
+  "runs": 98,
+  "items": 241,
+  "score_sum": 6396,
+  "mean_score": 26.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 115,
-  "items": 550,
-  "score_sum": 5171,
-  "mean_score": 9.4,
+  "runs": 116,
+  "items": 556,
+  "score_sum": 5286,
+  "mean_score": 9.5,
   "up": 0,
   "down": 0,
   "split": 0
@@ -63,9 +63,9 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 122,
-  "items": 566,
-  "score_sum": 2194,
+  "runs": 123,
+  "items": 567,
+  "score_sum": 2196,
   "mean_score": 3.9,
   "up": 0,
   "down": 0,
@@ -108,8 +108,8 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 116,
-  "items": 498,
+  "runs": 117,
+  "items": 499,
   "score_sum": 4033,
   "mean_score": 8.1,
   "up": 0,
@@ -117,8 +117,8 @@
   "split": 0
  },
  "Prello OR Vivla OR MYNE OR Altacasa property when:2d": {
-  "runs": 63,
-  "items": 91,
+  "runs": 64,
+  "items": 92,
   "score_sum": 35,
   "mean_score": 0.4,
   "up": 0,
@@ -126,18 +126,18 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 110,
-  "items": 356,
-  "score_sum": 3013,
+  "runs": 111,
+  "items": 359,
+  "score_sum": 3038,
   "mean_score": 8.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"commission split\" estate agency when:2d": {
-  "runs": 52,
-  "items": 59,
-  "score_sum": 419,
+  "runs": 53,
+  "items": 60,
+  "score_sum": 424,
   "mean_score": 7.1,
   "up": 0,
   "down": 0,
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 110,
-  "items": 2684,
+  "runs": 111,
+  "items": 2687,
   "score_sum": 3069,
   "mean_score": 1.1,
   "up": 0,
@@ -459,9 +459,9 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 111,
-  "items": 3393,
-  "score_sum": 3562,
+  "runs": 112,
+  "items": 3426,
+  "score_sum": 3567,
   "mean_score": 1.0,
   "up": 0,
   "down": 0,
