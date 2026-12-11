@@ -8,69 +8,6 @@
    "lang": "en",
    "date": "2026-11-16"
   },
-  "f24852f3183d94c2": {
-   "title": "Portugal's Governing Parties Propose Tighter Golden Visa Fund Rules, New €250,000 Social Route",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-10"
-  },
-  "f47746ac935fde94": {
-   "title": "Greece's Proposed 15% Property Transfer Tax Reaches Parliament",
-   "cat": "HEADLINE-GAP",
-   "query": "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-10"
-  },
-  "171666ff44b8b4c9": {
-   "title": "How to become a real estate agent in Spain? Conditions and steps to start working independently",
-   "cat": "REGULATORY",
-   "query": "\"الوساطة العقارية\" أوروبا OR إسبانيا when:2d",
-   "lang": "ar",
-   "date": "2026-11-10"
-  },
-  "a90faeb8b7bb5a6b": {
-   "title": "Short-term and room rentals now exceed residential rental listings in Spanish capitals",
-   "cat": "REGULATORY",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-10"
-  },
-  "140c1b660afe853c": {
-   "title": "Home sales fall 11% in Alicante and Elche while prices rise up to 16.6%",
-   "cat": "DEMAND-FLOW",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-10"
-  },
-  "04ec55451f43488d": {
-   "title": "Canaries finalize new Housing Plan with more rental and first-time buyer aid for youth",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-10"
-  },
-  "01ddbeb89d5092c6": {
-   "title": "A job change could affect tax exemption for homes bought under IMT Jovem",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-10"
-  },
-  "7d9e2ad9de585f24": {
-   "title": "Five keys to understanding Spain's housing crisis before November 11 general strike",
-   "cat": "HEADLINE-GAP",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-10"
-  },
-  "d75b76ef516a8c7a": {
-   "title": "Spain's house prices outpace EU average for fourth consecutive year",
-   "cat": "DEMAND-FLOW",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-10"
-  },
   "758eb2fbdc0291a2": {
    "title": "Italy's 2027 Budget Law: tax changes and property incentives",
    "cat": "REGULATORY",
@@ -1253,6 +1190,62 @@
    "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
    "lang": "ar",
    "date": "2026-12-10"
+  },
+  "2158f27a0ce8186d": {
+   "title": "IMT: Tax authority limits exception for those changing homes",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-11"
+  },
+  "f0e9658cf52d47f3": {
+   "title": "Viana do Castelo increased IMI on 156 vacant properties in 2025, but courts challenge measure nationally",
+   "cat": "HEADLINE-GAP",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-11"
+  },
+  "9722938eae683d24": {
+   "title": "Amid tightening rental rules in Europe, experts recommend Athens, Valencia and Warsaw for foreign investors",
+   "cat": "REGULATORY",
+   "query": "\"التأشيرة الذهبية\" عقار أوروبا when:2d",
+   "lang": "ar",
+   "date": "2026-12-11"
+  },
+  "6f7af969253248f0": {
+   "title": "171 billion euros in European real estate investments over 9 months.. and housing accounts for 26%",
+   "cat": "DEMAND-FLOW",
+   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
+   "lang": "ar",
+   "date": "2026-12-11"
+  },
+  "e4176cb49710a5bc": {
+   "title": "OpenAI launches ChatGPT toolkit for property agents",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-11"
+  },
+  "07f9c7af7622bfb5": {
+   "title": "Greece's Property Market Is Slowing: Where Apartment Prices Are Rising Fastest",
+   "cat": "DEMAND-FLOW",
+   "query": "\"international buyers\" Portugal OR Italy property when:2d",
+   "lang": "en",
+   "date": "2026-12-11"
+  },
+  "7fc604de0b7c600a": {
+   "title": "Second Homes and Vacant Properties: The Final Tax Deadlines of 2026 Before the Reform",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-11"
+  },
+  "2cd3b006f6877326": {
+   "title": "Housing in Portugal in 2027: what will (and won't) change for landlords and property owners",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-11"
   }
  },
  "votes": {}

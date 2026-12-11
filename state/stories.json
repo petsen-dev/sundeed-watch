@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 51,
-  "last_seen": "2026-12-10",
-  "last_headline": "OpenAI Launches Real Estate Agent Plugin for ChatGPT, Auto-Generates Client-Dedicated Sites"
+  "count": 52,
+  "last_seen": "2026-12-11",
+  "last_headline": "OpenAI launches ChatGPT toolkit for property agents"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -37,9 +37,9 @@
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
   "first_seen": "2026-08-28",
-  "count": 19,
-  "last_seen": "2026-12-09",
-  "last_headline": "Young people maintain IMT exemption if they relocate for work over 100 km"
+  "count": 20,
+  "last_seen": "2026-12-11",
+  "last_headline": "IMT: Tax authority limits exception for those changing homes"
  },
  "ecb-rate-outlook": {
   "label": "ECB Rate Trajectory",
@@ -58,16 +58,16 @@
  "europe-capital-inflow": {
   "label": "Europe Capital Inflow Share",
   "first_seen": "2026-09-04",
-  "count": 19,
-  "last_seen": "2026-12-07",
-  "last_headline": "Investor confidence in eurozone falls for third consecutive month"
+  "count": 20,
+  "last_seen": "2026-12-11",
+  "last_headline": "171 billion euros in European real estate investments over 9 months.. and housing accounts for 26%"
  },
  "portugal-rental-regulation": {
   "label": "Portugal Rental Market Reform",
   "first_seen": "2026-09-05",
-  "count": 13,
-  "last_seen": "2026-11-22",
-  "last_headline": "60% of council rentals in Lisbon are under €100"
+  "count": 14,
+  "last_seen": "2026-12-11",
+  "last_headline": "Housing in Portugal in 2027: what will (and won't) change for landlords and property owners"
  },
  "foreign-ownership-map": {
   "label": "Foreign Buyer Eligibility Map",
@@ -86,9 +86,9 @@
  "eu-str-crackdown": {
   "label": "EU Short-Term Rental Crackdown",
   "first_seen": "2026-09-10",
-  "count": 12,
-  "last_seen": "2026-11-19",
-  "last_headline": "Spain orders removal of 8,352 illegal tourist rental adverts"
+  "count": 13,
+  "last_seen": "2026-12-11",
+  "last_headline": "Amid tightening rental rules in Europe, experts recommend Athens, Valencia and Warsaw for foreign investors"
  },
  "portugal-ifici-tax": {
   "label": "Portugal IFICI Tax Regime",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 15,
-  "last_seen": "2026-12-05",
-  "last_headline": "Refunds. IMI increase up to 920% \"is disproportionate and unconstitutional\""
+  "count": 16,
+  "last_seen": "2026-12-11",
+  "last_headline": "Viana do Castelo increased IMI on 156 vacant properties in 2025, but courts challenge measure nationally"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -359,9 +359,9 @@
  "greece-price-growth": {
   "label": "Greece Price Growth",
   "first_seen": "2026-10-31",
-  "count": 6,
-  "last_seen": "2026-11-23",
-  "last_headline": "Just 3.7% of Homes for Sale in Attica Meet Buyer Needs"
+  "count": 7,
+  "last_seen": "2026-12-11",
+  "last_headline": "Greece's Property Market Is Slowing: Where Apartment Prices Are Rising Fastest"
  },
  "france-political-risk": {
   "label": "France 2027 Election Property Risk",
@@ -387,9 +387,9 @@
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
   "first_seen": "2026-11-05",
-  "count": 5,
-  "last_seen": "2026-12-09",
-  "last_headline": "Tax revenue from second homes in France down 10%"
+  "count": 6,
+  "last_seen": "2026-12-11",
+  "last_headline": "Second Homes and Vacant Properties: The Final Tax Deadlines of 2026 Before the Reform"
  },
  "greece-crypto-tax": {
   "label": "Greece Crypto Tax Law",

@@ -18,37 +18,37 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 116,
-  "items": 358,
-  "score_sum": 8148,
-  "mean_score": 22.8,
+  "runs": 117,
+  "items": 359,
+  "score_sum": 8213,
+  "mean_score": 22.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 108,
-  "items": 307,
-  "score_sum": 5681,
+  "runs": 109,
+  "items": 308,
+  "score_sum": 5686,
   "mean_score": 18.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"international buyers\" Portugal OR Italy property when:2d": {
-  "runs": 98,
-  "items": 241,
-  "score_sum": 6396,
-  "mean_score": 26.5,
+  "runs": 99,
+  "items": 244,
+  "score_sum": 6516,
+  "mean_score": 26.7,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 116,
-  "items": 556,
-  "score_sum": 5286,
-  "mean_score": 9.5,
+  "runs": 117,
+  "items": 565,
+  "score_sum": 5451,
+  "mean_score": 9.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -63,10 +63,10 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 123,
-  "items": 567,
-  "score_sum": 2196,
-  "mean_score": 3.9,
+  "runs": 124,
+  "items": 574,
+  "score_sum": 2291,
+  "mean_score": 4.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -90,35 +90,35 @@
   "split": 0
  },
  "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d": {
-  "runs": 93,
-  "items": 244,
-  "score_sum": 7639,
-  "mean_score": 31.3,
+  "runs": 94,
+  "items": 245,
+  "score_sum": 7647,
+  "mean_score": 31.2,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"foreign buyer\" intitle:ban OR intitle:restriction property when:2d": {
-  "runs": 42,
-  "items": 62,
+  "runs": 43,
+  "items": 63,
   "score_sum": 689,
-  "mean_score": 11.1,
+  "mean_score": 10.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 117,
-  "items": 499,
-  "score_sum": 4033,
-  "mean_score": 8.1,
+  "runs": 118,
+  "items": 504,
+  "score_sum": 4173,
+  "mean_score": 8.3,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "Prello OR Vivla OR MYNE OR Altacasa property when:2d": {
-  "runs": 64,
-  "items": 92,
+  "runs": 65,
+  "items": 93,
   "score_sum": 35,
   "mean_score": 0.4,
   "up": 0,
@@ -126,10 +126,10 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 111,
-  "items": 359,
-  "score_sum": 3038,
-  "mean_score": 8.5,
+  "runs": 112,
+  "items": 363,
+  "score_sum": 3118,
+  "mean_score": 8.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -153,19 +153,19 @@
   "split": 0
  },
  "\"co-ownership\" \"second home\" OR \"holiday home\" when:2d": {
-  "runs": 35,
-  "items": 42,
-  "score_sum": 1630,
+  "runs": 36,
+  "items": 43,
+  "score_sum": 1670,
   "mean_score": 38.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:Pacaso when:2d": {
-  "runs": 16,
-  "items": 16,
-  "score_sum": 510,
-  "mean_score": 31.9,
+  "runs": 17,
+  "items": 17,
+  "score_sum": 512,
+  "mean_score": 30.1,
   "up": 0,
   "down": 0,
   "split": 0
@@ -180,9 +180,9 @@
   "split": 0
  },
  "[feed] property_industry_eye": {
-  "runs": 92,
-  "items": 989,
-  "score_sum": 8814,
+  "runs": 93,
+  "items": 1000,
+  "score_sum": 8899,
   "mean_score": 8.9,
   "up": 0,
   "down": 0,
@@ -450,18 +450,18 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 111,
-  "items": 2687,
-  "score_sum": 3069,
+  "runs": 112,
+  "items": 2697,
+  "score_sum": 3084,
   "mean_score": 1.1,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 112,
-  "items": 3426,
-  "score_sum": 3567,
+  "runs": 113,
+  "items": 3466,
+  "score_sum": 3572,
   "mean_score": 1.0,
   "up": 0,
   "down": 0,
@@ -522,10 +522,10 @@
   "split": 0
  },
  "\"property portal\" intitle:buyers when:2d": {
-  "runs": 27,
-  "items": 28,
-  "score_sum": 617,
-  "mean_score": 22.0,
+  "runs": 28,
+  "items": 30,
+  "score_sum": 712,
+  "mean_score": 23.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -540,19 +540,19 @@
   "split": 0
  },
  "[feed] spanish_property_insight": {
-  "runs": 35,
-  "items": 50,
-  "score_sum": 2019,
-  "mean_score": 40.4,
+  "runs": 36,
+  "items": 51,
+  "score_sum": 2054,
+  "mean_score": 40.3,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "intitle:IMT OR intitle:IMI alteração imóveis when:2d": {
-  "runs": 52,
-  "items": 93,
-  "score_sum": 4225,
-  "mean_score": 45.4,
+  "runs": 53,
+  "items": 95,
+  "score_sum": 4332,
+  "mean_score": 45.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,19 +567,19 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 55,
-  "items": 97,
-  "score_sum": 3631,
-  "mean_score": 37.4,
+  "runs": 56,
+  "items": 100,
+  "score_sum": 3746,
+  "mean_score": 37.5,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 43,
-  "items": 77,
-  "score_sum": 375,
-  "mean_score": 4.9,
+  "runs": 44,
+  "items": 81,
+  "score_sum": 420,
+  "mean_score": 5.2,
   "up": 0,
   "down": 0,
   "split": 0
@@ -594,10 +594,10 @@
   "split": 0
  },
  "\"المستثمرون الخليجيون\" أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 25,
-  "items": 31,
+  "runs": 26,
+  "items": 32,
   "score_sum": 127,
-  "mean_score": 4.1,
+  "mean_score": 4.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -612,10 +612,10 @@
   "split": 0
  },
  "site:alarabiya.net \"الإقامة الذهبية\" OR \"شراء عقار\" when:2d": {
-  "runs": 15,
-  "items": 19,
+  "runs": 16,
+  "items": 20,
   "score_sum": 177,
-  "mean_score": 9.3,
+  "mean_score": 8.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -747,10 +747,10 @@
   "split": 0
  },
  "intitle:ITP tipo Andalucía OR Valencia OR Baleares when:2d": {
-  "runs": 13,
-  "items": 17,
+  "runs": 14,
+  "items": 18,
   "score_sum": 919,
-  "mean_score": 54.1,
+  "mean_score": 51.1,
   "up": 0,
   "down": 0,
   "split": 0
@@ -882,10 +882,10 @@
   "split": 0
  },
  "\"التأشيرة الذهبية\" عقار أوروبا when:2d": {
-  "runs": 2,
-  "items": 4,
-  "score_sum": 80,
-  "mean_score": 20.0,
+  "runs": 3,
+  "items": 5,
+  "score_sum": 155,
+  "mean_score": 31.0,
   "up": 0,
   "down": 0,
   "split": 0
