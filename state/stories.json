@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 52,
-  "last_seen": "2026-12-11",
-  "last_headline": "OpenAI launches ChatGPT toolkit for property agents"
+  "count": 53,
+  "last_seen": "2026-12-12",
+  "last_headline": "Estate agents risk becoming invisible to buyers as AI reshapes property searches"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 39,
-  "last_seen": "2026-12-09",
-  "last_headline": "Foreign demand for housing in Spain: moderation and diversification"
+  "count": 40,
+  "last_seen": "2026-12-12",
+  "last_headline": "Foreign demand for Spanish property hits new record in 2026 as domestic market cools"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -86,9 +86,9 @@
  "eu-str-crackdown": {
   "label": "EU Short-Term Rental Crackdown",
   "first_seen": "2026-09-10",
-  "count": 13,
-  "last_seen": "2026-12-11",
-  "last_headline": "Amid tightening rental rules in Europe, experts recommend Athens, Valencia and Warsaw for foreign investors"
+  "count": 14,
+  "last_seen": "2026-12-12",
+  "last_headline": "Reminder: Spain's new 10% VAT on holiday rentals is now in force"
  },
  "portugal-ifici-tax": {
   "label": "Portugal IFICI Tax Regime",
@@ -387,9 +387,9 @@
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
   "first_seen": "2026-11-05",
-  "count": 6,
-  "last_seen": "2026-12-11",
-  "last_headline": "Second Homes and Vacant Properties: The Final Tax Deadlines of 2026 Before the Reform"
+  "count": 7,
+  "last_seen": "2026-12-12",
+  "last_headline": "French property tax after energy upgrades: How to challenge a refused exemption on your second home"
  },
  "greece-crypto-tax": {
   "label": "Greece Crypto Tax Law",
