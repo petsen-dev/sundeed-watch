@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 53,
-  "last_seen": "2026-12-12",
-  "last_headline": "Estate agents risk becoming invisible to buyers as AI reshapes property searches"
+  "count": 54,
+  "last_seen": "2026-12-13",
+  "last_headline": "ChatGPT Real Estate Agent Sparks Realtor Replacement Fears"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 40,
-  "last_seen": "2026-12-12",
-  "last_headline": "Foreign demand for Spanish property hits new record in 2026 as domestic market cools"
+  "count": 41,
+  "last_seen": "2026-12-13",
+  "last_headline": "Foreigners also step on the brakes in home purchasing in Spain due to price boom"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -359,9 +359,9 @@
  "greece-price-growth": {
   "label": "Greece Price Growth",
   "first_seen": "2026-10-31",
-  "count": 7,
-  "last_seen": "2026-12-11",
-  "last_headline": "Greece's Property Market Is Slowing: Where Apartment Prices Are Rising Fastest"
+  "count": 8,
+  "last_seen": "2026-12-13",
+  "last_headline": "More Foreign Property Buyers Plan to Move to Greece, Survey Finds"
  },
  "france-political-risk": {
   "label": "France 2027 Election Property Risk",
@@ -457,9 +457,9 @@
  "spain-second-home-tax-2027": {
   "label": "Spain Second-Home Tax Change 2027",
   "first_seen": "2026-12-07",
-  "count": 1,
-  "last_seen": "2026-12-07",
-  "last_headline": "Confirmed in Spain's Official Gazette: the tax on owning a second home changes in January, up for some, down for others"
+  "count": 2,
+  "last_seen": "2026-12-13",
+  "last_headline": "Andalusia cuts ITP when buying second-hand property from 1 January: main tax changes in 2027"
  },
  "eu-second-country-permit": {
   "label": "EU Second-Country Residence Permit",
@@ -467,5 +467,12 @@
   "count": 1,
   "last_seen": "2026-12-08",
   "last_headline": "The Overlooked EU Permit That Lets You Move to a Second Country"
+ },
+ "europe-wealth-tax-contagion": {
+  "label": "European Wealth Tax Contagion",
+  "first_seen": "2026-12-13",
+  "count": 1,
+  "last_seen": "2026-12-13",
+  "last_headline": "Zucker wealth tax: Hungary begins implementation; other European countries may follow"
  }
 }

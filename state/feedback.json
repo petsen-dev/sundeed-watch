@@ -15,41 +15,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "97f97be8ae16b19b": {
-   "title": "Spain experiences widespread disruptions in first general strike in 14 years",
-   "cat": "REGULATORY",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-11-12"
-  },
-  "7aa934e47ccf7bd7": {
-   "title": "Greece Golden Visa Statistics 2026: Fewer Applications, More Approvals and a Shrinking Backlog",
-   "cat": "DEMAND-FLOW",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-12"
-  },
-  "aa171eef17e44fa4": {
-   "title": "The Permanent Deputation approves the government's first housing decree but rejects automatic lease renewal",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-12"
-  },
-  "bf6da70ddbc6854a": {
-   "title": "Municipalities fill coffers with IMT. Loulé and Grândola increase dependence on real estate",
-   "cat": "DEMAND-FLOW",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-12"
-  },
-  "e590c3872856894c": {
-   "title": "Wealthy Foreign Buyers Grow More Bullish on Greek Property Market",
-   "cat": "DEMAND-FLOW",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-12"
-  },
   "e2f64d06c3074208": {
    "title": "Spain approves housing decree with new 10% VAT on holiday rentals",
    "cat": "REGULATORY",
@@ -1232,6 +1197,41 @@
    "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
    "lang": "en",
    "date": "2026-12-12"
+  },
+  "e539eb377b9d2b2c": {
+   "title": "Foreigners also step on the brakes in home purchasing in Spain due to price boom",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-13"
+  },
+  "59ca7dca6276c1c3": {
+   "title": "Andalusia cuts ITP when buying second-hand property from 1 January: main tax changes in 2027",
+   "cat": "REGULATORY",
+   "query": "intitle:ITP tipo Andalucía OR Valencia OR Baleares when:2d",
+   "lang": "es",
+   "date": "2026-12-13"
+  },
+  "ff0634865cafe074": {
+   "title": "Zucker wealth tax: Hungary begins implementation; other European countries may follow",
+   "cat": "REGULATORY",
+   "query": "\"ضريبة العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-13"
+  },
+  "06844f7f1e3e3688": {
+   "title": "More Foreign Property Buyers Plan to Move to Greece, Survey Finds",
+   "cat": "DEMAND-FLOW",
+   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
+   "lang": "en",
+   "date": "2026-12-13"
+  },
+  "17f10e361951646e": {
+   "title": "ChatGPT Real Estate Agent Sparks Realtor Replacement Fears",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-13"
   }
  },
  "votes": {}

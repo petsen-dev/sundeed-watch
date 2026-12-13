@@ -1,9 +1,9 @@
 {
  "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d": {
-  "runs": 59,
-  "items": 92,
-  "score_sum": 3700,
-  "mean_score": 40.2,
+  "runs": 60,
+  "items": 93,
+  "score_sum": 3750,
+  "mean_score": 40.3,
   "up": 0,
   "down": 0,
   "split": 0
@@ -27,10 +27,10 @@
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 110,
-  "items": 311,
+  "runs": 111,
+  "items": 312,
   "score_sum": 5721,
-  "mean_score": 18.4,
+  "mean_score": 18.3,
   "up": 0,
   "down": 0,
   "split": 0
@@ -45,9 +45,9 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 118,
-  "items": 569,
-  "score_sum": 5616,
+  "runs": 119,
+  "items": 574,
+  "score_sum": 5681,
   "mean_score": 9.9,
   "up": 0,
   "down": 0,
@@ -63,8 +63,8 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 125,
-  "items": 575,
+  "runs": 126,
+  "items": 576,
   "score_sum": 2294,
   "mean_score": 4.0,
   "up": 0,
@@ -81,10 +81,10 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 113,
-  "items": 322,
-  "score_sum": 11476,
-  "mean_score": 35.6,
+  "runs": 114,
+  "items": 323,
+  "score_sum": 11541,
+  "mean_score": 35.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -108,9 +108,9 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 119,
-  "items": 507,
-  "score_sum": 4278,
+  "runs": 120,
+  "items": 512,
+  "score_sum": 4283,
   "mean_score": 8.4,
   "up": 0,
   "down": 0,
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 113,
-  "items": 2704,
+  "runs": 114,
+  "items": 2716,
   "score_sum": 3084,
   "mean_score": 1.1,
   "up": 0,
@@ -459,10 +459,10 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 114,
-  "items": 3516,
-  "score_sum": 3645,
-  "mean_score": 1.0,
+  "runs": 115,
+  "items": 3558,
+  "score_sum": 3760,
+  "mean_score": 1.1,
   "up": 0,
   "down": 0,
   "split": 0
@@ -495,10 +495,10 @@
   "split": 0
  },
  "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d": {
-  "runs": 9,
-  "items": 10,
-  "score_sum": 533,
-  "mean_score": 53.3,
+  "runs": 10,
+  "items": 11,
+  "score_sum": 548,
+  "mean_score": 49.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -522,10 +522,10 @@
   "split": 0
  },
  "\"property portal\" intitle:buyers when:2d": {
-  "runs": 28,
-  "items": 30,
+  "runs": 29,
+  "items": 31,
   "score_sum": 712,
-  "mean_score": 23.7,
+  "mean_score": 23.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -549,10 +549,10 @@
   "split": 0
  },
  "intitle:IMT OR intitle:IMI alteração imóveis when:2d": {
-  "runs": 53,
-  "items": 95,
-  "score_sum": 4332,
-  "mean_score": 45.6,
+  "runs": 54,
+  "items": 97,
+  "score_sum": 4392,
+  "mean_score": 45.3,
   "up": 0,
   "down": 0,
   "split": 0
@@ -576,28 +576,28 @@
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 45,
-  "items": 85,
-  "score_sum": 425,
+  "runs": 46,
+  "items": 86,
+  "score_sum": 430,
   "mean_score": 5.0,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"ضريبة العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 10,
-  "items": 12,
-  "score_sum": 273,
-  "mean_score": 22.8,
+  "runs": 11,
+  "items": 13,
+  "score_sum": 338,
+  "mean_score": 26.0,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"المستثمرون الخليجيون\" أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 26,
-  "items": 32,
+  "runs": 27,
+  "items": 33,
   "score_sum": 127,
-  "mean_score": 4.0,
+  "mean_score": 3.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -648,10 +648,10 @@
   "split": 0
  },
  "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d": {
-  "runs": 14,
-  "items": 15,
-  "score_sum": 566,
-  "mean_score": 37.7,
+  "runs": 15,
+  "items": 16,
+  "score_sum": 601,
+  "mean_score": 37.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -747,10 +747,10 @@
   "split": 0
  },
  "intitle:ITP tipo Andalucía OR Valencia OR Baleares when:2d": {
-  "runs": 15,
-  "items": 19,
-  "score_sum": 919,
-  "mean_score": 48.4,
+  "runs": 16,
+  "items": 21,
+  "score_sum": 1095,
+  "mean_score": 52.1,
   "up": 0,
   "down": 0,
   "split": 0
