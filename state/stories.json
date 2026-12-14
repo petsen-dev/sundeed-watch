@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 59,
-  "last_seen": "2026-12-09",
-  "last_headline": "From Spain to Greece: Southern Europe Rethinks Property-Based Golden Visas Over Housing Affordability Concerns"
+  "count": 60,
+  "last_seen": "2026-12-14",
+  "last_headline": "Portuguese President Promulgates Nationality Law Regulation"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 54,
-  "last_seen": "2026-12-13",
-  "last_headline": "ChatGPT Real Estate Agent Sparks Realtor Replacement Fears"
+  "count": 55,
+  "last_seen": "2026-12-14",
+  "last_headline": "Royal Financial Group Expands European Financing Practice After Surpassing $850 Million In Transaction Value"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -268,9 +268,9 @@
  "portugal-housing-protest": {
   "label": "Portugal Housing Cost Protests",
   "first_seen": "2026-10-11",
-  "count": 11,
-  "last_seen": "2026-11-17",
-  "last_headline": "Portugal Housing Crisis Sparks Massive Protests Across 32 Cities"
+  "count": 12,
+  "last_seen": "2026-12-14",
+  "last_headline": "From Lisbon to Rome: protests against high cost of living and housing crisis return to European streets"
  },
  "spain-investment-account-tax": {
   "label": "Spain €150k Investment Account Tax Break",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 16,
-  "last_seen": "2026-12-11",
-  "last_headline": "Viana do Castelo increased IMI on 156 vacant properties in 2025, but courts challenge measure nationally"
+  "count": 17,
+  "last_seen": "2026-12-14",
+  "last_headline": "Court annulled tax valuation in Portugal municipality"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",

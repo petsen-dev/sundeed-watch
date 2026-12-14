@@ -18,19 +18,19 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 117,
-  "items": 359,
-  "score_sum": 8213,
-  "mean_score": 22.9,
+  "runs": 118,
+  "items": 368,
+  "score_sum": 8245,
+  "mean_score": 22.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 111,
-  "items": 312,
-  "score_sum": 5721,
-  "mean_score": 18.3,
+  "runs": 112,
+  "items": 316,
+  "score_sum": 5886,
+  "mean_score": 18.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -45,9 +45,9 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 119,
-  "items": 574,
-  "score_sum": 5681,
+  "runs": 120,
+  "items": 576,
+  "score_sum": 5689,
   "mean_score": 9.9,
   "up": 0,
   "down": 0,
@@ -63,9 +63,9 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 126,
-  "items": 576,
-  "score_sum": 2294,
+  "runs": 127,
+  "items": 584,
+  "score_sum": 2329,
   "mean_score": 4.0,
   "up": 0,
   "down": 0,
@@ -99,26 +99,26 @@
   "split": 0
  },
  "\"foreign buyer\" intitle:ban OR intitle:restriction property when:2d": {
-  "runs": 43,
-  "items": 63,
+  "runs": 44,
+  "items": 64,
   "score_sum": 689,
-  "mean_score": 10.9,
+  "mean_score": 10.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 120,
-  "items": 512,
+  "runs": 121,
+  "items": 513,
   "score_sum": 4283,
-  "mean_score": 8.4,
+  "mean_score": 8.3,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "Prello OR Vivla OR MYNE OR Altacasa property when:2d": {
-  "runs": 66,
-  "items": 94,
+  "runs": 67,
+  "items": 95,
   "score_sum": 35,
   "mean_score": 0.4,
   "up": 0,
@@ -126,19 +126,19 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 113,
-  "items": 365,
-  "score_sum": 3118,
-  "mean_score": 8.5,
+  "runs": 114,
+  "items": 368,
+  "score_sum": 3165,
+  "mean_score": 8.6,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"commission split\" estate agency when:2d": {
-  "runs": 53,
-  "items": 60,
+  "runs": 54,
+  "items": 61,
   "score_sum": 424,
-  "mean_score": 7.1,
+  "mean_score": 7.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -450,18 +450,18 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 114,
-  "items": 2716,
-  "score_sum": 3084,
+  "runs": 115,
+  "items": 2728,
+  "score_sum": 3119,
   "mean_score": 1.1,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 115,
-  "items": 3558,
-  "score_sum": 3760,
+  "runs": 116,
+  "items": 3594,
+  "score_sum": 3775,
   "mean_score": 1.1,
   "up": 0,
   "down": 0,
@@ -567,9 +567,9 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 57,
-  "items": 101,
-  "score_sum": 3751,
+  "runs": 58,
+  "items": 104,
+  "score_sum": 3862,
   "mean_score": 37.1,
   "up": 0,
   "down": 0,
@@ -612,10 +612,10 @@
   "split": 0
  },
  "site:alarabiya.net \"الإقامة الذهبية\" OR \"شراء عقار\" when:2d": {
-  "runs": 16,
-  "items": 20,
-  "score_sum": 177,
-  "mean_score": 8.8,
+  "runs": 17,
+  "items": 21,
+  "score_sum": 202,
+  "mean_score": 9.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -639,10 +639,10 @@
   "split": 0
  },
  "\"personal shopper inmobiliario\" when:2d": {
-  "runs": 41,
-  "items": 57,
-  "score_sum": 2044,
-  "mean_score": 35.9,
+  "runs": 42,
+  "items": 58,
+  "score_sum": 2076,
+  "mean_score": 35.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -657,10 +657,10 @@
   "split": 0
  },
  "intitle:\"fractional ownership\" property when:2d": {
-  "runs": 12,
-  "items": 13,
+  "runs": 13,
+  "items": 14,
   "score_sum": 284,
-  "mean_score": 21.8,
+  "mean_score": 20.3,
   "up": 0,
   "down": 0,
   "split": 0

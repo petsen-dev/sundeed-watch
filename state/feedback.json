@@ -15,55 +15,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "e2f64d06c3074208": {
-   "title": "Spain approves housing decree with new 10% VAT on holiday rentals",
-   "cat": "REGULATORY",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-13"
-  },
-  "a8c68cb5148e1e04": {
-   "title": "Spain bans evictions of vulnerable groups until 2030 and restricts real-estate funds",
-   "cat": "REGULATORY",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-13"
-  },
-  "23667187b39e1abb": {
-   "title": "Ara Més - Frent Ampli calls for limiting home purchases to Balearic residents",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-13"
-  },
-  "27d87c3a027485c3": {
-   "title": "Portugal's proposed rental law criticised for leaving both landlords and tenants worse off",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-13"
-  },
-  "25c64ff07898ab6d": {
-   "title": "More than 300 agents gather as AI threatens to reshape traditional agency model",
-   "cat": "CHANNEL",
-   "query": "[feed] property_industry_eye",
-   "lang": "en",
-   "date": "2026-11-13"
-  },
-  "23d49d0588cc2154": {
-   "title": "Loures Council approves reduction in IMI and IRS participation",
-   "cat": "REGULATORY",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-13"
-  },
-  "8b14ab55bf4d1645": {
-   "title": "Marbella property market shift: prime homes become scarcer",
-   "cat": "DEMAND-FLOW",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-13"
-  },
   "8d7395aef8e21526": {
    "title": "Valido demands prohibition of home purchases in the Canary Islands to non-residents to stop speculation",
    "cat": "REGULATORY",
@@ -1232,6 +1183,34 @@
    "query": "ChatGPT OR \"AI agent\" property buying when:2d",
    "lang": "en",
    "date": "2026-12-13"
+  },
+  "3ce8f78d1d10fa77": {
+   "title": "From Lisbon to Rome: protests against high cost of living and housing crisis return to European streets",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-14"
+  },
+  "dc0617261263fd97": {
+   "title": "Court annulled tax valuation in Portugal municipality",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-14"
+  },
+  "ad3cf3e8b389a121": {
+   "title": "Portuguese President Promulgates Nationality Law Regulation",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-14"
+  },
+  "4eb35469433712b1": {
+   "title": "Royal Financial Group Expands European Financing Practice After Surpassing $850 Million In Transaction Value",
+   "cat": "CHANNEL",
+   "query": "\"cross-border\" property buyers Europe when:2d",
+   "lang": "en",
+   "date": "2026-12-14"
   }
  },
  "votes": {}
