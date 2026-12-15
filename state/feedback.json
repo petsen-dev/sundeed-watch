@@ -15,34 +15,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "8d7395aef8e21526": {
-   "title": "Valido demands prohibition of home purchases in the Canary Islands to non-residents to stop speculation",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-14"
-  },
-  "9930d147fd6cf507": {
-   "title": "Spain's Prime Minister calls for early elections",
-   "cat": "OTHER",
-   "query": "site:aawsat.com عقارات أوروبا when:2d",
-   "lang": "ar",
-   "date": "2026-11-14"
-  },
-  "590fa5c42afa3b3e": {
-   "title": "Unanimity in Ibiza to create aid for owners who rent their homes at affordable prices",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-14"
-  },
-  "c5c76054898e5224": {
-   "title": "Town halls collected millions of euros with IMT, 858 thousand per day just for Lisbon",
-   "cat": "DEMAND-FLOW",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-14"
-  },
   "82f7f936d76a36d4": {
    "title": "Thousands of people, of all ages, fill streets demanding accessible housing",
    "cat": "OTHER",
@@ -1211,6 +1183,55 @@
    "query": "\"cross-border\" property buyers Europe when:2d",
    "lang": "en",
    "date": "2026-12-14"
+  },
+  "cb36db8ee4a25557": {
+   "title": "Paris targets 100,000 vacant and second homes with tax changes",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-15"
+  },
+  "a69a2cac266cc38a": {
+   "title": "Morocco Bay deal in Spain hits defence and intelligence objections",
+   "cat": "REGULATORY",
+   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
+   "lang": "ar",
+   "date": "2026-12-15"
+  },
+  "c39b1a647599b095": {
+   "title": "British pensioner's Spanish home sold without his knowledge in alleged identity fraud",
+   "cat": "REGULATORY",
+   "query": "[feed] spanish_property_insight",
+   "lang": "en",
+   "date": "2026-12-15"
+  },
+  "8c46539e447190aa": {
+   "title": "Spain penalizes real estate agencies for discrimination against Moroccans in apartment rentals",
+   "cat": "REGULATORY",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-15"
+  },
+  "e08eedbac97d95ea": {
+   "title": "Canary Islands capitals: housing rises over 14%",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-15"
+  },
+  "a2b85d54b09cf18b": {
+   "title": "Protests hit Portugal and Italy over rising rental prices",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-15"
+  },
+  "3202ddcfc5062ab8": {
+   "title": "Golden visa Portugal tax benefits for foreign residents in 2026",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-15"
   }
  },
  "votes": {}
