@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 55,
-  "last_seen": "2026-12-14",
-  "last_headline": "Royal Financial Group Expands European Financing Practice After Surpassing $850 Million In Transaction Value"
+  "count": 56,
+  "last_seen": "2026-12-16",
+  "last_headline": "BestAgent welcomes Trading Standards scrutiny as dispute with agents deepens"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 41,
-  "last_seen": "2026-12-13",
-  "last_headline": "Foreigners also step on the brakes in home purchasing in Spain due to price boom"
+  "count": 42,
+  "last_seen": "2026-12-16",
+  "last_headline": "Moroccans top foreign buyers of real estate in Spain, surpassing the British"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -79,9 +79,9 @@
  "greece-noneu-tax": {
   "label": "Greece Non-EU Buyer Transfer Tax",
   "first_seen": "2026-09-07",
-  "count": 15,
-  "last_seen": "2026-11-18",
-  "last_headline": "Greek Parliament Passes 15% Transfer Tax on Homes Bought by Non-EU Tax Residents"
+  "count": 16,
+  "last_seen": "2026-12-16",
+  "last_headline": "Greek property transfer tax increase in 2027: what does it mean for overseas buyers?"
  },
  "eu-str-crackdown": {
   "label": "EU Short-Term Rental Crackdown",
@@ -380,9 +380,9 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 13,
-  "last_seen": "2026-12-15",
-  "last_headline": "Canary Islands capitals: housing rises over 14%"
+  "count": 14,
+  "last_seen": "2026-12-16",
+  "last_headline": "Asián acknowledges that limiting home purchase is \"discrimination\" that must be approved by the EU"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",

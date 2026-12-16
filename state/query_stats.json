@@ -18,18 +18,18 @@
   "split": 0
  },
  "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d": {
-  "runs": 119,
-  "items": 372,
-  "score_sum": 8280,
-  "mean_score": 22.3,
+  "runs": 120,
+  "items": 374,
+  "score_sum": 8360,
+  "mean_score": 22.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 113,
-  "items": 319,
-  "score_sum": 5981,
+  "runs": 114,
+  "items": 322,
+  "score_sum": 6031,
   "mean_score": 18.7,
   "up": 0,
   "down": 0,
@@ -45,10 +45,10 @@
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 121,
-  "items": 585,
-  "score_sum": 5734,
-  "mean_score": 9.8,
+  "runs": 122,
+  "items": 603,
+  "score_sum": 5799,
+  "mean_score": 9.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -63,9 +63,9 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 128,
-  "items": 585,
-  "score_sum": 2329,
+  "runs": 129,
+  "items": 592,
+  "score_sum": 2379,
   "mean_score": 4.0,
   "up": 0,
   "down": 0,
@@ -81,9 +81,9 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 115,
-  "items": 326,
-  "score_sum": 11648,
+  "runs": 116,
+  "items": 329,
+  "score_sum": 11761,
   "mean_score": 35.7,
   "up": 0,
   "down": 0,
@@ -108,9 +108,9 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 122,
-  "items": 516,
-  "score_sum": 4411,
+  "runs": 123,
+  "items": 522,
+  "score_sum": 4423,
   "mean_score": 8.5,
   "up": 0,
   "down": 0,
@@ -126,10 +126,10 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 115,
-  "items": 374,
-  "score_sum": 3230,
-  "mean_score": 8.6,
+  "runs": 116,
+  "items": 379,
+  "score_sum": 3319,
+  "mean_score": 8.8,
   "up": 0,
   "down": 0,
   "split": 0
@@ -153,10 +153,10 @@
   "split": 0
  },
  "\"co-ownership\" \"second home\" OR \"holiday home\" when:2d": {
-  "runs": 36,
-  "items": 43,
-  "score_sum": 1670,
-  "mean_score": 38.8,
+  "runs": 37,
+  "items": 44,
+  "score_sum": 1685,
+  "mean_score": 38.3,
   "up": 0,
   "down": 0,
   "split": 0
@@ -180,10 +180,10 @@
   "split": 0
  },
  "[feed] property_industry_eye": {
-  "runs": 95,
-  "items": 1021,
-  "score_sum": 9086,
-  "mean_score": 8.9,
+  "runs": 96,
+  "items": 1034,
+  "score_sum": 9323,
+  "mean_score": 9.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -450,26 +450,26 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 116,
-  "items": 2740,
-  "score_sum": 3154,
+  "runs": 117,
+  "items": 2748,
+  "score_sum": 3174,
   "mean_score": 1.2,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 117,
-  "items": 3622,
-  "score_sum": 3795,
-  "mean_score": 1.0,
+  "runs": 118,
+  "items": 3652,
+  "score_sum": 3850,
+  "mean_score": 1.1,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "site:english.alarabiya.net property Spain OR Portugal OR Greece when:2d": {
-  "runs": 17,
-  "items": 18,
+  "runs": 18,
+  "items": 19,
   "score_sum": 0,
   "mean_score": 0.0,
   "up": 0,
@@ -495,10 +495,10 @@
   "split": 0
  },
  "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d": {
-  "runs": 10,
-  "items": 11,
-  "score_sum": 548,
-  "mean_score": 49.8,
+  "runs": 11,
+  "items": 12,
+  "score_sum": 623,
+  "mean_score": 51.9,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,19 +567,19 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 59,
-  "items": 109,
-  "score_sum": 4035,
-  "mean_score": 37.0,
+  "runs": 60,
+  "items": 111,
+  "score_sum": 4037,
+  "mean_score": 36.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 47,
-  "items": 90,
-  "score_sum": 430,
-  "mean_score": 4.8,
+  "runs": 48,
+  "items": 97,
+  "score_sum": 458,
+  "mean_score": 4.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -630,10 +630,10 @@
   "split": 0
  },
  "\"الاستثمار العقاري\" أوروبا الخليج when:2d": {
-  "runs": 24,
-  "items": 34,
+  "runs": 25,
+  "items": 37,
   "score_sum": 96,
-  "mean_score": 2.8,
+  "mean_score": 2.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -837,19 +837,19 @@
   "split": 0
  },
  "\"الملكية الجزئية\" عقار أوروبا when:2d": {
-  "runs": 5,
-  "items": 5,
-  "score_sum": 15,
-  "mean_score": 3.0,
+  "runs": 6,
+  "items": 8,
+  "score_sum": 30,
+  "mean_score": 3.8,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "[feed] inman": {
-  "runs": 2,
-  "items": 7,
-  "score_sum": 60,
-  "mean_score": 8.6,
+  "runs": 3,
+  "items": 21,
+  "score_sum": 99,
+  "mean_score": 4.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -873,8 +873,8 @@
   "split": 0
  },
  "\"referral fee\" real estate intitle:rule OR intitle:regulation when:2d": {
-  "runs": 1,
-  "items": 1,
+  "runs": 2,
+  "items": 2,
   "score_sum": 0,
   "mean_score": 0.0,
   "up": 0,
@@ -904,6 +904,15 @@
   "items": 1,
   "score_sum": 25,
   "mean_score": 25.0,
+  "up": 0,
+  "down": 0,
+  "split": 0
+ },
+ "\"شراء عقار\" دليل أوروبا when:2d": {
+  "runs": 1,
+  "items": 3,
+  "score_sum": 35,
+  "mean_score": 11.7,
   "up": 0,
   "down": 0,
   "split": 0

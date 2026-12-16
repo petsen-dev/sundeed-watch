@@ -15,20 +15,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "82f7f936d76a36d4": {
-   "title": "Thousands of people, of all ages, fill streets demanding accessible housing",
-   "cat": "OTHER",
-   "query": "[feed] portugal_resident",
-   "lang": "en",
-   "date": "2026-11-15"
-  },
-  "2138d0f8d2e4faed": {
-   "title": "Santos Silva admits legislative elections could come before 2029 due to government \"wear and tear\"",
-   "cat": "OTHER",
-   "query": "[feed] portugal_resident",
-   "lang": "en",
-   "date": "2026-11-15"
-  },
   "6c626e0a9f3eec57": {
    "title": "Greece Raises Transfer Tax to 15% for Non-EU Buyers",
    "cat": "REGULATORY",
@@ -1232,6 +1218,34 @@
    "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
    "lang": "en",
    "date": "2026-12-15"
+  },
+  "fffcaa9fd76a2488": {
+   "title": "Greek property transfer tax increase in 2027: what does it mean for overseas buyers?",
+   "cat": "REGULATORY",
+   "query": "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-16"
+  },
+  "1940fedabc376c87": {
+   "title": "Moroccans top foreign buyers of real estate in Spain, surpassing the British",
+   "cat": "DEMAND-FLOW",
+   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
+   "lang": "ar",
+   "date": "2026-12-16"
+  },
+  "c3828d4dea6beb22": {
+   "title": "Asián acknowledges that limiting home purchase is \"discrimination\" that must be approved by the EU",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-16"
+  },
+  "d740f918322a022e": {
+   "title": "BestAgent welcomes Trading Standards scrutiny as dispute with agents deepens",
+   "cat": "REGULATORY",
+   "query": "[feed] property_industry_eye",
+   "lang": "en",
+   "date": "2026-12-16"
   }
  },
  "votes": {}
