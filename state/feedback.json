@@ -1,61 +1,12 @@
 {
  "offset": 576377887,
  "sent": {
-  "85be6ba112f08974": {
-   "title": "Foreign Buyers Drive Luxury Boom on Athens Riviera",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-11-16"
-  },
   "12e500a6267dcf0e": {
    "title": "Portugal's Governing Parties Propose Stricter Golden Visa Fund Rules, New €250,000 Route",
    "cat": "REGULATORY",
    "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
    "lang": "en",
    "date": "2026-11-27"
-  },
-  "6c626e0a9f3eec57": {
-   "title": "Greece Raises Transfer Tax to 15% for Non-EU Buyers",
-   "cat": "REGULATORY",
-   "query": "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-16"
-  },
-  "7ad99a3fddc84718": {
-   "title": "European legislation allows Spain to ban tourist rentals in housing-stressed areas",
-   "cat": "REGULATORY",
-   "query": "\"الإيجار قصير الأجل\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-16"
-  },
-  "c93ec720e7add2c2": {
-   "title": "Foreign non-resident home purchases plunge 35% in Barcelona",
-   "cat": "DEMAND-FLOW",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-16"
-  },
-  "2352165ca20f8ea9": {
-   "title": "AD to facilitate Golden Visa investment in social funds",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-16"
-  },
-  "eff449143c982db9": {
-   "title": "Why Portugal Still Welcomes the Buyers Spain Is Turning Away, According to Nick Houwen",
-   "cat": "DEMAND-FLOW",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-16"
-  },
-  "5493f1bd26bd21db": {
-   "title": "Protests ignite across Europe from Paris to Lisbon: 100 arrested in unrest in Barcelona, Prague and Milan; housing crisis and high cost of living inflame streets and generational c",
-   "cat": "DEMAND-FLOW",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-11-16"
   },
   "b6b50684c784790b": {
    "title": "Greece Enacts 15% Property Transfer Tax for Buyers Living Outside the EU",
@@ -1246,6 +1197,48 @@
    "query": "[feed] property_industry_eye",
    "lang": "en",
    "date": "2026-12-16"
+  },
+  "d9468609cff2d74e": {
+   "title": "Canary Islands admits that ban on home purchases by non-residents is discrimination and must be approved by EU",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-17"
+  },
+  "098012750c35fbee": {
+   "title": "BlackRock enters new phase of investment in luxury European real estate",
+   "cat": "DEMAND-FLOW",
+   "query": "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-17"
+  },
+  "31dfba083ef15ab1": {
+   "title": "Tax the Rich? Why Governments Are Raising Taxes on Second Homes",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-17"
+  },
+  "beb4613c0f9e4dd1": {
+   "title": "Electoral uncertainty and investor withdrawal worsen the 22.4% collapse in home sales",
+   "cat": "DEMAND-FLOW",
+   "query": "\"personal shopper inmobiliario\" when:2d",
+   "lang": "es",
+   "date": "2026-12-17"
+  },
+  "6d4c58b82f3bc53d": {
+   "title": "Is foreign demand for Spanish property rising or falling? It depends who you ask",
+   "cat": "DEMAND-FLOW",
+   "query": "[feed] spanish_property_insight",
+   "lang": "en",
+   "date": "2026-12-17"
+  },
+  "db50ea2c5a4d6679": {
+   "title": "Turkey to Revoke 1,268 CBI Citizenships Over Sham Sales",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-17"
   }
  },
  "votes": {}
