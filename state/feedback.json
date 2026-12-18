@@ -8,76 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "b6b50684c784790b": {
-   "title": "Greece Enacts 15% Property Transfer Tax for Buyers Living Outside the EU",
-   "cat": "REGULATORY",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "17d4d855c80972f7": {
-   "title": "Airbnb listings in Barcelona fall 20% to lowest level since 2015",
-   "cat": "REGULATORY",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "7ccdd25a4081d6d7": {
-   "title": "Drago proposes limiting home purchases to non-residents and a separate minimum wage for Canaries",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-17"
-  },
-  "67842dc5500f4c92": {
-   "title": "Home sales volumes collapse 13.4% year-on-year in September, largest drop since May 2024",
-   "cat": "DEMAND-FLOW",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-17"
-  },
-  "4ad8ce477c5e5056": {
-   "title": "Portugal Housing Crisis Sparks Massive Protests Across 32 Cities",
-   "cat": "DEMAND-FLOW",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "03614f57f8d8a995": {
-   "title": "Financial Times: Greece Becoming an \"Unexpected\" Investment Haven as Foreign Interest Builds",
-   "cat": "DEMAND-FLOW",
-   "query": "\"cross-border\" property buyers Europe when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "37789cb36fbcc139": {
-   "title": "Want to Buy a Home in Italy or Costa Rica? This North Texas Realtor Built a Portal for That",
-   "cat": "CHANNEL",
-   "query": "\"American buyers\" Italy OR Portugal OR Spain property when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "269f2d3c6e8de5cb": {
-   "title": "MYNE buys Swiss co-ownership pioneer beyoul to court wealthy buyers",
-   "cat": "OWNERSHIP-MODEL",
-   "query": "\"co-ownership\" \"second home\" OR \"holiday home\" when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "ed4569fa8cbf7129": {
-   "title": "Will Spain's golden visa scheme be brought back by a right-wing government?",
-   "cat": "HEADLINE-GAP",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
-  "80ae46f7b89f7a08": {
-   "title": "Portugal's housing crisis has an unexpected winner: municipalities collect €2.31 billion",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-17"
-  },
   "f864102fbf924bc4": {
    "title": "Greek Parliament Passes 15% Transfer Tax on Homes Bought by Non-EU Tax Residents",
    "cat": "REGULATORY",
@@ -1239,6 +1169,41 @@
    "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
    "lang": "en",
    "date": "2026-12-17"
+  },
+  "562114eecfac1d61": {
+   "title": "The new turn in Spanish housing: sales fall 22.4% but foreign buyer pays record",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-18"
+  },
+  "dd7524f08736a669": {
+   "title": "Non-resident buyers in Portugal paid 35% more in 2025",
+   "cat": "DEMAND-FLOW",
+   "query": "\"international buyers\" Portugal OR Italy property when:2d",
+   "lang": "en",
+   "date": "2026-12-18"
+  },
+  "be0b225b215a57d7": {
+   "title": "Fastest Golden Visa in Southern Europe: Italy in 3.3 Months",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-18"
+  },
+  "5319cdefe4537577": {
+   "title": "IMI, IRS and surtax: will you pay more taxes in 2027? It depends on the municipality where you live",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-18"
+  },
+  "405d366146d52301": {
+   "title": "Housing, the great battle of the Canary Islands for 2027",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-18"
   }
  },
  "votes": {}
