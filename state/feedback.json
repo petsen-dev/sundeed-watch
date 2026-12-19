@@ -8,55 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "f864102fbf924bc4": {
-   "title": "Greek Parliament Passes 15% Transfer Tax on Homes Bought by Non-EU Tax Residents",
-   "cat": "REGULATORY",
-   "query": "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-18"
-  },
-  "d2d81b09b839fda8": {
-   "title": "Portugal to Redirect Golden Visa Investments to Local Companies",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-18"
-  },
-  "48ccfb0618649232": {
-   "title": "Foreign buyers' share of home purchases rises 49% in five years, to 16.05%",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores extranjeros\" vivienda intitle:datos OR intitle:sube when:2d",
-   "lang": "es",
-   "date": "2026-11-18"
-  },
-  "b4893f82ce05c5fe": {
-   "title": "Housing divides parties in Ibiza: build more, limit prices or curb foreign purchases",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-18"
-  },
-  "6484826398838b60": {
-   "title": "Minister Bustinduy backs 10% tax on large landowners' homes not rented affordably in Palma",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-18"
-  },
-  "62d41c6a38e5cb20": {
-   "title": "Early repayment commission, IMT and moderate rents: parties' housing proposals",
-   "cat": "REGULATORY",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-18"
-  },
-  "93dd11a2d08bf257": {
-   "title": "Home sales resume declines in September with a 13.4% drop",
-   "cat": "DEMAND-FLOW",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-18"
-  },
   "b1d894d55d8a466b": {
    "title": "Non-resident foreigners cut home purchases to five-year lows",
    "cat": "DEMAND-FLOW",
@@ -1204,6 +1155,34 @@
    "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
    "lang": "es",
    "date": "2026-12-18"
+  },
+  "e28ade0fea670b15": {
+   "title": "Portugal Sets Citizenship Tests and Income Check From January",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-19"
+  },
+  "45ea1c9c6e4b5596": {
+   "title": "Germany Clears Tighter Tax Reporting, Minimum Tax Changes",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-19"
+  },
+  "c105b7e919f75b3d": {
+   "title": "PS and CDU enable Almada fiscal package and reject BE's Family IMI",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-19"
+  },
+  "b4d5e760c8bab092": {
+   "title": "NTREIS gives Zillow an AI-era data license. Other MLSs are watching",
+   "cat": "CHANNEL",
+   "query": "[feed] inman",
+   "lang": "en",
+   "date": "2026-12-19"
   }
  },
  "votes": {}

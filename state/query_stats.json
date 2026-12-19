@@ -1,18 +1,18 @@
 {
  "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d": {
-  "runs": 60,
-  "items": 93,
-  "score_sum": 3750,
-  "mean_score": 40.3,
+  "runs": 61,
+  "items": 94,
+  "score_sum": 3755,
+  "mean_score": 39.9,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"compradores estrangeiros\" casa Portugal when:2d": {
-  "runs": 45,
-  "items": 83,
-  "score_sum": 3341,
-  "mean_score": 40.3,
+  "runs": 46,
+  "items": 84,
+  "score_sum": 3391,
+  "mean_score": 40.4,
   "up": 0,
   "down": 0,
   "split": 0
@@ -27,8 +27,8 @@
   "split": 0
  },
  "\"سوق العقارات\" إسبانيا OR البرتغال when:2d": {
-  "runs": 116,
-  "items": 328,
+  "runs": 117,
+  "items": 329,
   "score_sum": 6046,
   "mean_score": 18.4,
   "up": 0,
@@ -36,19 +36,19 @@
   "split": 0
  },
  "\"international buyers\" Portugal OR Italy property when:2d": {
-  "runs": 102,
-  "items": 255,
-  "score_sum": 6756,
-  "mean_score": 26.5,
+  "runs": 103,
+  "items": 256,
+  "score_sum": 6806,
+  "mean_score": 26.6,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "ChatGPT OR \"AI agent\" property buying when:2d": {
-  "runs": 124,
-  "items": 612,
-  "score_sum": 5934,
-  "mean_score": 9.7,
+  "runs": 125,
+  "items": 620,
+  "score_sum": 5969,
+  "mean_score": 9.6,
   "up": 0,
   "down": 0,
   "split": 0
@@ -63,8 +63,8 @@
   "split": 0
  },
  "\"الذكاء الاصطناعي\" عقارات أوروبا when:2d": {
-  "runs": 131,
-  "items": 606,
+  "runs": 132,
+  "items": 609,
   "score_sum": 2386,
   "mean_score": 3.9,
   "up": 0,
@@ -81,10 +81,10 @@
   "split": 0
  },
  "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d": {
-  "runs": 118,
-  "items": 338,
+  "runs": 119,
+  "items": 339,
   "score_sum": 12103,
-  "mean_score": 35.8,
+  "mean_score": 35.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -108,9 +108,9 @@
   "split": 0
  },
  "\"second home\" intitle:tax OR intitle:premium when:2d": {
-  "runs": 125,
-  "items": 532,
-  "score_sum": 4518,
+  "runs": 126,
+  "items": 536,
+  "score_sum": 4545,
   "mean_score": 8.5,
   "up": 0,
   "down": 0,
@@ -126,9 +126,9 @@
   "split": 0
  },
  "\"cross-border\" property buyers Europe when:2d": {
-  "runs": 118,
-  "items": 385,
-  "score_sum": 3357,
+  "runs": 119,
+  "items": 386,
+  "score_sum": 3359,
   "mean_score": 8.7,
   "up": 0,
   "down": 0,
@@ -153,10 +153,10 @@
   "split": 0
  },
  "\"co-ownership\" \"second home\" OR \"holiday home\" when:2d": {
-  "runs": 37,
-  "items": 44,
-  "score_sum": 1685,
-  "mean_score": 38.3,
+  "runs": 38,
+  "items": 45,
+  "score_sum": 1697,
+  "mean_score": 37.7,
   "up": 0,
   "down": 0,
   "split": 0
@@ -450,8 +450,8 @@
   "split": 0
  },
  "site:alarabiya.net عقارات أوروبا OR إسبانيا OR البرتغال when:2d": {
-  "runs": 119,
-  "items": 2776,
+  "runs": 120,
+  "items": 2779,
   "score_sum": 3254,
   "mean_score": 1.2,
   "up": 0,
@@ -459,9 +459,9 @@
   "split": 0
  },
  "site:aawsat.com عقارات أوروبا when:2d": {
-  "runs": 120,
-  "items": 3716,
-  "score_sum": 3955,
+  "runs": 121,
+  "items": 3756,
+  "score_sum": 3980,
   "mean_score": 1.1,
   "up": 0,
   "down": 0,
@@ -549,10 +549,10 @@
   "split": 0
  },
  "intitle:IMT OR intitle:IMI alteração imóveis when:2d": {
-  "runs": 55,
-  "items": 101,
-  "score_sum": 4492,
-  "mean_score": 44.5,
+  "runs": 56,
+  "items": 103,
+  "score_sum": 4532,
+  "mean_score": 44.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -567,18 +567,18 @@
   "split": 0
  },
  "\"IMT\" OR \"IMI\" Portugal property tax when:2d": {
-  "runs": 62,
-  "items": 118,
-  "score_sum": 4285,
-  "mean_score": 36.3,
+  "runs": 63,
+  "items": 122,
+  "score_sum": 4322,
+  "mean_score": 35.4,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"AI assistant\" property search intitle:launch when:2d": {
-  "runs": 50,
-  "items": 102,
-  "score_sum": 501,
+  "runs": 51,
+  "items": 103,
+  "score_sum": 509,
   "mean_score": 4.9,
   "up": 0,
   "down": 0,
@@ -648,10 +648,10 @@
   "split": 0
  },
  "قانون العقارات إسبانيا تأجيل OR إلغاء when:2d": {
-  "runs": 15,
-  "items": 16,
-  "score_sum": 601,
-  "mean_score": 37.6,
+  "runs": 16,
+  "items": 17,
+  "score_sum": 616,
+  "mean_score": 36.2,
   "up": 0,
   "down": 0,
   "split": 0
@@ -747,10 +747,10 @@
   "split": 0
  },
  "intitle:ITP tipo Andalucía OR Valencia OR Baleares when:2d": {
-  "runs": 16,
-  "items": 21,
-  "score_sum": 1095,
-  "mean_score": 52.1,
+  "runs": 17,
+  "items": 23,
+  "score_sum": 1242,
+  "mean_score": 54.0,
   "up": 0,
   "down": 0,
   "split": 0
@@ -846,19 +846,19 @@
   "split": 0
  },
  "[feed] inman": {
-  "runs": 5,
-  "items": 37,
-  "score_sum": 137,
-  "mean_score": 3.7,
+  "runs": 6,
+  "items": 46,
+  "score_sum": 195,
+  "mean_score": 4.2,
   "up": 0,
   "down": 0,
   "split": 0
  },
  "\"second home\" intitle:swap OR intitle:exchange platform when:2d": {
-  "runs": 5,
-  "items": 5,
+  "runs": 6,
+  "items": 6,
   "score_sum": 115,
-  "mean_score": 23.0,
+  "mean_score": 19.2,
   "up": 0,
   "down": 0,
   "split": 0

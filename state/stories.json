@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 63,
-  "last_seen": "2026-12-18",
-  "last_headline": "Fastest Golden Visa in Southern Europe: Italy in 3.3 Months"
+  "count": 64,
+  "last_seen": "2026-12-19",
+  "last_headline": "Portugal Sets Citizenship Tests and Income Check From January"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 57,
-  "last_seen": "2026-12-17",
-  "last_headline": "BlackRock enters new phase of investment in luxury European real estate"
+  "count": 58,
+  "last_seen": "2026-12-19",
+  "last_headline": "NTREIS gives Zillow an AI-era data license. Other MLSs are watching"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 18,
-  "last_seen": "2026-12-18",
-  "last_headline": "IMI, IRS and surtax: will you pay more taxes in 2027? It depends on the municipality where you live"
+  "count": 19,
+  "last_seen": "2026-12-19",
+  "last_headline": "PS and CDU enable Almada fiscal package and reject BE's Family IMI"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -450,9 +450,9 @@
  "germany-foreign-asset-disclosure": {
   "label": "Germany Foreign Asset Disclosure",
   "first_seen": "2026-12-03",
-  "count": 1,
-  "last_seen": "2026-12-03",
-  "last_headline": "Your money abroad is not beyond the state's eyes: how Germany reveals bank accounts and properties owned by its citizens and residents worldwide"
+  "count": 2,
+  "last_seen": "2026-12-19",
+  "last_headline": "Germany Clears Tighter Tax Reporting, Minimum Tax Changes"
  },
  "spain-second-home-tax-2027": {
   "label": "Spain Second-Home Tax Change 2027",
