@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 64,
-  "last_seen": "2026-12-19",
-  "last_headline": "Portugal Sets Citizenship Tests and Income Check From January"
+  "count": 65,
+  "last_seen": "2026-12-20",
+  "last_headline": "Turkish Investors in Greece's Golden Visa Program Nearly Double in a Year"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -72,9 +72,9 @@
  "foreign-ownership-map": {
   "label": "Foreign Buyer Eligibility Map",
   "first_seen": "2026-09-06",
-  "count": 36,
-  "last_seen": "2026-12-05",
-  "last_headline": "The Foreign Buyer Ban And Non-Resident Speculation Taxes After January 1, 2027: Where International Investors Stand"
+  "count": 37,
+  "last_seen": "2026-12-20",
+  "last_headline": "Portugal Votes to Take the UAE and 69 Others Off Its Tax-Haven Blacklist"
  },
  "greece-noneu-tax": {
   "label": "Greece Non-EU Buyer Transfer Tax",
@@ -149,9 +149,9 @@
  "spain-market-slowdown": {
   "label": "Spain Housing Market Slowdown",
   "first_seen": "2026-09-26",
-  "count": 21,
-  "last_seen": "2026-12-18",
-  "last_headline": "The new turn in Spanish housing: sales fall 22.4% but foreign buyer pays record"
+  "count": 22,
+  "last_seen": "2026-12-20",
+  "last_headline": "Spanish home sales fall 9.1pc in Q3 as the slowdown gathers pace"
  },
  "catalonia-asbestos-cert": {
   "label": "Catalonia Asbestos Certificate",
@@ -380,9 +380,9 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 16,
-  "last_seen": "2026-12-18",
-  "last_headline": "Housing, the great battle of the Canary Islands for 2027"
+  "count": 17,
+  "last_seen": "2026-12-20",
+  "last_headline": "Foreign residential property in Canaries hits ceiling at 3,171 euros per square meter"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
@@ -408,9 +408,9 @@
  "balearic-resident-restriction": {
   "label": "Balearic Resident-Only Purchase Push",
   "first_seen": "2026-11-13",
-  "count": 3,
-  "last_seen": "2026-11-27",
-  "last_headline": "\"There are already European countries where home purchases by non-residents are limited\""
+  "count": 4,
+  "last_seen": "2026-12-20",
+  "last_headline": "Housing starts rise in Spain and surge in the Balearics"
  },
  "balearic-rental-incentive": {
   "label": "Balearic Affordable-Rent Incentives",
@@ -495,5 +495,12 @@
   "count": 1,
   "last_seen": "2026-12-15",
   "last_headline": "Spain penalizes real estate agencies for discrimination against Moroccans in apartment rentals"
+ },
+ "spain-village-tax-incentive": {
+  "label": "Spain Village Living Tax Breaks",
+  "first_seen": "2026-12-20",
+  "count": 1,
+  "last_seen": "2026-12-20",
+  "last_headline": "Spanish village living tax breaks 2027"
  }
 }

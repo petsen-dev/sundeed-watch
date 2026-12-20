@@ -8,69 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "b1d894d55d8a466b": {
-   "title": "Non-resident foreigners cut home purchases to five-year lows",
-   "cat": "DEMAND-FLOW",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-19"
-  },
-  "835ea3f2c40f2f6d": {
-   "title": "Spain orders removal of 8,352 illegal tourist rental adverts",
-   "cat": "REGULATORY",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-19"
-  },
-  "57ff8e93d6af1239": {
-   "title": "Real estate supply shortage threatens Spain's growth. Building 100,000 units vs demand over 240,000.",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-19"
-  },
-  "42767e5ef84c241d": {
-   "title": "Portugal proposes tighter Golden Visa rules for investment funds",
-   "cat": "HEADLINE-GAP",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-19"
-  },
-  "065077cd4b5ed091": {
-   "title": "Doubling IMI for unrented non-resident homes in pressure zones yields little additional revenue to the State",
-   "cat": "HEADLINE-GAP",
-   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
-   "lang": "pt",
-   "date": "2026-11-19"
-  },
-  "dc81299f9f011a52": {
-   "title": "Lisbon backs vacant-home tax penalties and approves two new hotels",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-19"
-  },
-  "57f98a5f52903641": {
-   "title": "29N election programs: What parties propose on taxation in buying a home",
-   "cat": "REGULATORY",
-   "query": "\"ITP\" OR \"impuesto de transmisiones\" Spain property when:2d",
-   "lang": "en",
-   "date": "2026-11-19"
-  },
-  "8c78c254b251bde3": {
-   "title": "A housing researcher and expert in Ibiza: 'There are countries that prohibit non-residents from buying homes'",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-19"
-  },
-  "b7a3d47dae126092": {
-   "title": "Portugal has Europe's biggest gap between house prices and incomes",
-   "cat": "DEMAND-FLOW",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-19"
-  },
   "c127b98cc49e22a8": {
    "title": "Fall in Spanish purchases raises foreign buyer share to 16% of residential market",
    "cat": "DEMAND-FLOW",
@@ -1183,6 +1120,48 @@
    "query": "[feed] inman",
    "lang": "en",
    "date": "2026-12-19"
+  },
+  "fd35dc9840734118": {
+   "title": "Portugal Votes to Take the UAE and 69 Others Off Its Tax-Haven Blacklist",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-20"
+  },
+  "890b0a07c1a675e9": {
+   "title": "Turkish Investors in Greece's Golden Visa Program Nearly Double in a Year",
+   "cat": "DEMAND-FLOW",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-20"
+  },
+  "2a12f9a4abdbc51a": {
+   "title": "Spanish home sales fall 9.1pc in Q3 as the slowdown gathers pace",
+   "cat": "DEMAND-FLOW",
+   "query": "[feed] spanish_property_insight",
+   "lang": "en",
+   "date": "2026-12-20"
+  },
+  "95b76f86fed7afde": {
+   "title": "Foreign residential property in Canaries hits ceiling at 3,171 euros per square meter",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-20"
+  },
+  "bd5f117654441c5d": {
+   "title": "Housing starts rise in Spain and surge in the Balearics",
+   "cat": "DEMAND-FLOW",
+   "query": "[feed] spanish_property_insight",
+   "lang": "en",
+   "date": "2026-12-20"
+  },
+  "96d6da423ee00e5e": {
+   "title": "Spanish village living tax breaks 2027",
+   "cat": "REGULATORY",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-20"
   }
  },
  "votes": {}
