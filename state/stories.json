@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 65,
-  "last_seen": "2026-12-20",
-  "last_headline": "Turkish Investors in Greece's Golden Visa Program Nearly Double in a Year"
+  "count": 66,
+  "last_seen": "2026-12-21",
+  "last_headline": "Portugal Plans to Create New Golden Visa Route – Cuts Required Investment in Scientific Research Route to €250,000"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 43,
-  "last_seen": "2026-12-17",
-  "last_headline": "Is foreign demand for Spanish property rising or falling? It depends who you ask"
+  "count": 44,
+  "last_seen": "2026-12-21",
+  "last_headline": "Foreign home purchases plunge to pandemic levels in first year without 'golden visa'"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -198,9 +198,9 @@
  "spain-nonresident-tax-deadline": {
   "label": "Spain Non-Resident Tax Deadline",
   "first_seen": "2026-10-02",
-  "count": 7,
-  "last_seen": "2026-12-04",
-  "last_headline": "Own a property in Spain? Two tax changes British homeowners should understand before 2027"
+  "count": 8,
+  "last_seen": "2026-12-21",
+  "last_headline": "Brits who have property in Spain given urgent December tax warning"
  },
  "india-outbound-wealth": {
   "label": "India Outbound Property Wealth",
@@ -352,9 +352,9 @@
  "capital-transfer-scrutiny": {
   "label": "Cross-Border Transfer Scrutiny",
   "first_seen": "2026-10-31",
-  "count": 2,
-  "last_seen": "2026-11-27",
-  "last_headline": "UAE tax warning issued to residents who own property in Spain"
+  "count": 3,
+  "last_seen": "2026-12-21",
+  "last_headline": "Europe Is Mapping Private Wealth, and Property Is Next"
  },
  "greece-price-growth": {
   "label": "Greece Price Growth",
@@ -380,9 +380,9 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 17,
-  "last_seen": "2026-12-20",
-  "last_headline": "Foreign residential property in Canaries hits ceiling at 3,171 euros per square meter"
+  "count": 18,
+  "last_seen": "2026-12-21",
+  "last_headline": "Clavijo admits difficulties but trusts limiting foreign home purchases by zone: 'The councillor's doubts are mine too'"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
@@ -457,9 +457,9 @@
  "spain-second-home-tax-2027": {
   "label": "Spain Second-Home Tax Change 2027",
   "first_seen": "2026-12-07",
-  "count": 2,
-  "last_seen": "2026-12-13",
-  "last_headline": "Andalusia cuts ITP when buying second-hand property from 1 January: main tax changes in 2027"
+  "count": 3,
+  "last_seen": "2026-12-21",
+  "last_headline": "Navarra: 3% transfer tax on primary residence from 2027"
  },
  "eu-second-country-permit": {
   "label": "EU Second-Country Residence Permit",

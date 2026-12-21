@@ -8,34 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "c127b98cc49e22a8": {
-   "title": "Fall in Spanish purchases raises foreign buyer share to 16% of residential market",
-   "cat": "DEMAND-FLOW",
-   "query": "\"personal shopper inmobiliario\" when:2d",
-   "lang": "es",
-   "date": "2026-11-20"
-  },
-  "99f16f125e64ea32": {
-   "title": "Golden Visa investors threaten legal action against Portugal over new Nationality Law",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-20"
-  },
-  "8edac19749578d8b": {
-   "title": "Second home exodus leaves councils facing £48m council tax shortfall",
-   "cat": "OTHER",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-20"
-  },
-  "fe27b01d325567c8": {
-   "title": "Milan Won Over the Global Elite. Residents Are Paying the Price",
-   "cat": "OTHER",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-20"
-  },
   "563952428861e5d5": {
    "title": "Portugal approves second-home tax exemption",
    "cat": "REGULATORY",
@@ -1162,6 +1134,48 @@
    "query": "ChatGPT OR \"AI agent\" property buying when:2d",
    "lang": "en",
    "date": "2026-12-20"
+  },
+  "8bf351c1fc678ff0": {
+   "title": "Foreign home purchases plunge to pandemic levels in first year without 'golden visa'",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-21"
+  },
+  "55bcffa5146b1473": {
+   "title": "Portugal Plans to Create New Golden Visa Route – Cuts Required Investment in Scientific Research Route to €250,000",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-21"
+  },
+  "7ee6a46c37bb13f2": {
+   "title": "Europe Is Mapping Private Wealth, and Property Is Next",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-21"
+  },
+  "577d158e86dfdf02": {
+   "title": "Brits who have property in Spain given urgent December tax warning",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-21"
+  },
+  "f2ce3086d5a4f857": {
+   "title": "Navarra: 3% transfer tax on primary residence from 2027",
+   "cat": "REGULATORY",
+   "query": "intitle:ITP tipo Andalucía OR Valencia OR Baleares when:2d",
+   "lang": "es",
+   "date": "2026-12-21"
+  },
+  "b5d3c853fb0fa9f2": {
+   "title": "Clavijo admits difficulties but trusts limiting foreign home purchases by zone: 'The councillor's doubts are mine too'",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-21"
   }
  },
  "votes": {}
