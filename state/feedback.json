@@ -8,41 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "563952428861e5d5": {
-   "title": "Portugal approves second-home tax exemption",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-21"
-  },
-  "e5ee70430510112d": {
-   "title": "Compromís-Front Valencià proposes restricting home purchases to residents",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-21"
-  },
-  "a31a8b6c6abcd626": {
-   "title": "New figures confirm Spanish property market slowdown",
-   "cat": "DEMAND-FLOW",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-21"
-  },
-  "af1edfdbdda68b8d": {
-   "title": "After the Golden Visa: Why Gulf Institutions Are Still Buying Into Portugal",
-   "cat": "DEMAND-FLOW",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-21"
-  },
-  "e4e4863b72ebc014": {
-   "title": "Can you extend a rental contract in Spain for two additional years? Here are the conditions.",
-   "cat": "REGULATORY",
-   "query": "\"ضريبة العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-21"
-  },
   "6aaa70fa8b89ecf9": {
    "title": "Portugal approves second-home tax exemption",
    "cat": "REGULATORY",
@@ -1176,6 +1141,55 @@
    "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
    "lang": "es",
    "date": "2026-12-21"
+  },
+  "bd253b6e2747bcdb": {
+   "title": "Reference price per square metre for IMI purposes rises to €750 in 2027",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-22"
+  },
+  "ac80d96b97a9f65c": {
+   "title": "Clavijo maintains pledge to limit foreign home purchases in Canaries",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-22"
+  },
+  "a3919498a235b35d": {
+   "title": "María Cristina Buendía, notary: renewal of licence every five years and new responsible declaration on sale remain mandatory for tourist flats in Valencia",
+   "cat": "REGULATORY",
+   "query": "\"vivienda de uso turístico\" intitle:licencia OR intitle:moratoria when:2d",
+   "lang": "es",
+   "date": "2026-12-22"
+  },
+  "f62fff61bde12c32": {
+   "title": "Andalusia concentrates one in four non-resident foreign home purchases",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-22"
+  },
+  "1bbff42b61619820": {
+   "title": "Stagwell integrates Mobian Agent Ads so brands can buy sponsored facts read by AI bots",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-22"
+  },
+  "5aa93af3ffceb47f": {
+   "title": "Inspectius Offers €5 Property Checks Instead of Subscriptions, Even for A.I. Assistants",
+   "cat": "CHANNEL",
+   "query": "ChatGPT OR \"AI agent\" property buying when:2d",
+   "lang": "en",
+   "date": "2026-12-22"
+  },
+  "97a90597a66bc58e": {
+   "title": "Why the battle for agents is moving beyond the commission split",
+   "cat": "COMMISSION-MODEL",
+   "query": "[feed] inman",
+   "lang": "en",
+   "date": "2026-12-22"
   }
  },
  "votes": {}

@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 58,
-  "last_seen": "2026-12-19",
-  "last_headline": "NTREIS gives Zillow an AI-era data license. Other MLSs are watching"
+  "count": 59,
+  "last_seen": "2026-12-22",
+  "last_headline": "Stagwell integrates Mobian Agent Ads so brands can buy sponsored facts read by AI bots"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 44,
-  "last_seen": "2026-12-21",
-  "last_headline": "Foreign home purchases plunge to pandemic levels in first year without 'golden visa'"
+  "count": 45,
+  "last_seen": "2026-12-22",
+  "last_headline": "Andalusia concentrates one in four non-resident foreign home purchases"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -86,9 +86,9 @@
  "eu-str-crackdown": {
   "label": "EU Short-Term Rental Crackdown",
   "first_seen": "2026-09-10",
-  "count": 14,
-  "last_seen": "2026-12-12",
-  "last_headline": "Reminder: Spain's new 10% VAT on holiday rentals is now in force"
+  "count": 15,
+  "last_seen": "2026-12-22",
+  "last_headline": "María Cristina Buendía, notary: renewal of licence every five years and new responsible declaration on sale remain mandatory for tourist flats in Valencia"
  },
  "portugal-ifici-tax": {
   "label": "Portugal IFICI Tax Regime",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 19,
-  "last_seen": "2026-12-19",
-  "last_headline": "PS and CDU enable Almada fiscal package and reject BE's Family IMI"
+  "count": 20,
+  "last_seen": "2026-12-22",
+  "last_headline": "Reference price per square metre for IMI purposes rises to €750 in 2027"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",
@@ -380,9 +380,9 @@
  "canary-islands-residency": {
   "label": "Canary Islands Resident-Only Housing Push",
   "first_seen": "2026-11-04",
-  "count": 18,
-  "last_seen": "2026-12-21",
-  "last_headline": "Clavijo admits difficulties but trusts limiting foreign home purchases by zone: 'The councillor's doubts are mine too'"
+  "count": 19,
+  "last_seen": "2026-12-22",
+  "last_headline": "Clavijo maintains pledge to limit foreign home purchases in Canaries"
  },
  "france-second-home-tax-bills": {
   "label": "France Second-Home Tax Bills",
@@ -485,9 +485,9 @@
  "spain-property-title-fraud": {
   "label": "Spain Property Title Fraud Risk",
   "first_seen": "2026-12-15",
-  "count": 1,
-  "last_seen": "2026-12-15",
-  "last_headline": "British pensioner's Spanish home sold without his knowledge in alleged identity fraud"
+  "count": 2,
+  "last_seen": "2026-12-22",
+  "last_headline": "Inspectius Offers €5 Property Checks Instead of Subscriptions, Even for A.I. Assistants"
  },
  "spain-agent-conduct-enforcement": {
   "label": "Spain Agent Conduct Enforcement",
@@ -502,5 +502,12 @@
   "count": 1,
   "last_seen": "2026-12-20",
   "last_headline": "Spanish village living tax breaks 2027"
+ },
+ "commission-model-shift": {
+  "label": "Commission Model Shift",
+  "first_seen": "2026-12-22",
+  "count": 1,
+  "last_seen": "2026-12-22",
+  "last_headline": "Why the battle for agents is moving beyond the commission split"
  }
 }
