@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 66,
-  "last_seen": "2026-12-21",
-  "last_headline": "Portugal Plans to Create New Golden Visa Route – Cuts Required Investment in Scientific Research Route to €250,000"
+  "count": 67,
+  "last_seen": "2026-12-23",
+  "last_headline": "Luxembourg Scraps a Golden Visa Almost Nobody Used"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -30,9 +30,9 @@
  "spain-foreign-demand": {
   "label": "Spain Foreign Buyer Demand",
   "first_seen": "2026-08-27",
-  "count": 45,
-  "last_seen": "2026-12-22",
-  "last_headline": "Andalusia concentrates one in four non-resident foreign home purchases"
+  "count": 46,
+  "last_seen": "2026-12-23",
+  "last_headline": "Andalusia concentrates almost one in five foreign home purchases in Spain despite braking international demand"
  },
  "portugal-imt-reform": {
   "label": "Portugal IMT Tax Reform",
@@ -79,9 +79,9 @@
  "greece-noneu-tax": {
   "label": "Greece Non-EU Buyer Transfer Tax",
   "first_seen": "2026-09-07",
-  "count": 16,
-  "last_seen": "2026-12-16",
-  "last_headline": "Greek property transfer tax increase in 2027: what does it mean for overseas buyers?"
+  "count": 17,
+  "last_seen": "2026-12-23",
+  "last_headline": "Greece Golden Visa Update: Will the Property Transfer Tax Rise to 15%?"
  },
  "eu-str-crackdown": {
   "label": "EU Short-Term Rental Crackdown",
@@ -240,9 +240,9 @@
  "spain-political-housing-crisis": {
   "label": "Spain Housing-Driven Political Crisis",
   "first_seen": "2026-10-06",
-  "count": 31,
-  "last_seen": "2026-12-09",
-  "last_headline": "Concerns Moroccans in Spain.. Feijóo will ratify three new housing and rental laws within first 100 days"
+  "count": 32,
+  "last_seen": "2026-12-23",
+  "last_headline": "Sánchez leaves Feijóo the decision to waive 1,400 million from bank tax for housing policies"
  },
  "portugal-coastal-protest": {
   "label": "Portugal Coastal Development Backlash",
@@ -303,9 +303,9 @@
  "portugal-imi-tax": {
   "label": "Portugal IMI Property Tax Rise",
   "first_seen": "2026-10-16",
-  "count": 20,
-  "last_seen": "2026-12-22",
-  "last_headline": "Reference price per square metre for IMI purposes rises to €750 in 2027"
+  "count": 21,
+  "last_seen": "2026-12-23",
+  "last_headline": "Average construction value for IMI calculation rises to €600/m² in 2027"
  },
  "italy-relocation-incentive": {
   "label": "Italy Rural Relocation Incentives",

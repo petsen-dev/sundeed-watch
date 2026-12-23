@@ -8,69 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "6aaa70fa8b89ecf9": {
-   "title": "Portugal approves second-home tax exemption",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-22"
-  },
-  "a0bcd07cd3cc7850": {
-   "title": "Almost one in six home buyers is already foreign: where it reaches almost half the market",
-   "cat": "DEMAND-FLOW",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-22"
-  },
-  "c6897a597f7d3ebd": {
-   "title": "Foreigners buy 25% of homes in Portugal",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
-   "lang": "pt",
-   "date": "2026-11-22"
-  },
-  "fdbc84299aa98bef": {
-   "title": "Dils Lucas Fox 2027 market report: Slower sales but further price rises expected in Spain",
-   "cat": "DEMAND-FLOW",
-   "query": "[feed] spanish_property_insight",
-   "lang": "en",
-   "date": "2026-11-22"
-  },
-  "400dd5c7a863650c": {
-   "title": "Study: Spanish government delay in providing housing units worsened supply shortage and raised property and rental prices",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-22"
-  },
-  "4106eb5a66cef2b8": {
-   "title": "Teodoro Sosa demands solutions for Canary Islands on immigration, housing and transport: 'They cannot leave us alone'",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-22"
-  },
-  "ddf870d045756846": {
-   "title": "Second Homes in England Fall by Nearly 20,000 as Council Tax Premiums Hit Owners",
-   "cat": "OTHER",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-22"
-  },
-  "4ec8e05ae0e5602f": {
-   "title": "60% of council rentals in Lisbon are under €100",
-   "cat": "DEMAND-FLOW",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-11-22"
-  },
-  "86e9e10c8e45ad5a": {
-   "title": "Luxury real estate market in Portugal witnessing increased interest amid uncertainty in the Middle East",
-   "cat": "DEMAND-FLOW",
-   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
-   "lang": "ar",
-   "date": "2026-11-22"
-  },
   "adc1bafded4d9359": {
    "title": "Nationality Law vote confirms extension to Golden Visa pathway – but uncertainties remain",
    "cat": "REGULATORY",
@@ -1190,6 +1127,41 @@
    "query": "[feed] inman",
    "lang": "en",
    "date": "2026-12-22"
+  },
+  "91e30f544bc25b62": {
+   "title": "Average construction value for IMI calculation rises to €600/m² in 2027",
+   "cat": "REGULATORY",
+   "query": "intitle:IMT OR intitle:IMI alteração imóveis when:2d",
+   "lang": "pt",
+   "date": "2026-12-23"
+  },
+  "33a9ddfd00cdf909": {
+   "title": "Greece Golden Visa Update: Will the Property Transfer Tax Rise to 15%?",
+   "cat": "REGULATORY",
+   "query": "intitle:\"transfer tax\" Spain OR Portugal OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-23"
+  },
+  "e8f70930aaff8606": {
+   "title": "Sánchez leaves Feijóo the decision to waive 1,400 million from bank tax for housing policies",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-23"
+  },
+  "f4e89244d8caa7dc": {
+   "title": "Andalusia concentrates almost one in five foreign home purchases in Spain despite braking international demand",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-23"
+  },
+  "cfe1762e34e5a1c2": {
+   "title": "Luxembourg Scraps a Golden Visa Almost Nobody Used",
+   "cat": "OTHER",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-23"
   }
  },
  "votes": {}
