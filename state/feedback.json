@@ -8,55 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "adc1bafded4d9359": {
-   "title": "Nationality Law vote confirms extension to Golden Visa pathway – but uncertainties remain",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-23"
-  },
-  "5bb4992aec9a9b4b": {
-   "title": "Compromís calls for banning home purchases by non-residents in Marina Alta amid housing emergency",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-23"
-  },
-  "f4182e2ef9693fe3": {
-   "title": "Lisbon rents rose 76% while house prices rose 27%",
-   "cat": "DEMAND-FLOW",
-   "query": "عقارات ماربيا OR \"كوستا ديل سول\" OR لشبونة when:2d",
-   "lang": "ar",
-   "date": "2026-11-23"
-  },
-  "23e737a2441fe545": {
-   "title": "Second-home tax: what to check ahead of December 2026 deadline",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-23"
-  },
-  "0500a8b10eac7847": {
-   "title": "Foreigners represented 28% of home purchases in Portugal",
-   "cat": "DEMAND-FLOW",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-23"
-  },
-  "d91fa63b632e9a38": {
-   "title": "Just 3.7% of Homes for Sale in Attica Meet Buyer Needs",
-   "cat": "DEMAND-FLOW",
-   "query": "\"Gulf\" OR \"Middle East\" buyers Spain OR Portugal OR Greece property when:2d",
-   "lang": "en",
-   "date": "2026-11-23"
-  },
-  "5b566013621fa860": {
-   "title": "Portugal young people with an undivided inheritance retain exemption from Property Transfer Tax",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-23"
-  },
   "f38556fdbbea6e03": {
    "title": "Spain Introduces 10% VAT on Holiday Rentals From December 1",
    "cat": "REGULATORY",
@@ -1162,6 +1113,34 @@
    "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
    "lang": "en",
    "date": "2026-12-23"
+  },
+  "9327e13dc0bb514f": {
+   "title": "Property tax calculation to change in Portugal",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-24"
+  },
+  "3a7a4121f2574160": {
+   "title": "Housing: why can they limit purchases and Canaries cannot?",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-24"
+  },
+  "ac130dffee5f9dc7": {
+   "title": "Housing sales fell 7.8% until September, with 508,369 transactions",
+   "cat": "DEMAND-FLOW",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-24"
+  },
+  "154979665ec1f472": {
+   "title": "Pacaso Splits Italian Villa into Eight Shares",
+   "cat": "OWNERSHIP-MODEL",
+   "query": "intitle:Pacaso when:2d",
+   "lang": "en",
+   "date": "2026-12-24"
   }
  },
  "votes": {}
