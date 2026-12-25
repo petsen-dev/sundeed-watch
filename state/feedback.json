@@ -8,55 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "f38556fdbbea6e03": {
-   "title": "Spain Introduces 10% VAT on Holiday Rentals From December 1",
-   "cat": "REGULATORY",
-   "query": "\"ITP\" OR \"impuesto de transmisiones\" Spain property when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
-  "aa05c835cda07980": {
-   "title": "Portugal approves tax relief for second-home sales",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
-  "98ad80078d947e99": {
-   "title": "Portugal Golden Visa Fund Rules Approved for May 2027",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
-  "08890b349a1776b9": {
-   "title": "Foreign home purchases in Lisbon fall to 2017 lows",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
-   "lang": "pt",
-   "date": "2026-11-24"
-  },
-  "b932a351ccd314d0": {
-   "title": "Second homes set to bring in millions in extra council tax",
-   "cat": "REGULATORY",
-   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
-  "c53c43b851b5e4db": {
-   "title": "Why Big Investors Are Buying Europe's Holiday Parks",
-   "cat": "OWNERSHIP-MODEL",
-   "query": "\"cross-border\" property buyers Europe when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
-  "eb22c3cd3416f68a": {
-   "title": "IMF calls for review of Portugal youth home-buying support",
-   "cat": "REGULATORY",
-   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
-   "lang": "en",
-   "date": "2026-11-24"
-  },
   "b9e50345a49becc1": {
    "title": "Portugal's parliament approves Golden Visa changes under 2027 State Budget",
    "cat": "REGULATORY",
@@ -1141,6 +1092,34 @@
    "query": "intitle:Pacaso when:2d",
    "lang": "en",
    "date": "2026-12-24"
+  },
+  "270c6102490974b7": {
+   "title": "Greece Golden Visa: The 3 Property Tiers, the Single-Property Rule and the 5-Year Permit",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-25"
+  },
+  "07b8d8d7f6c17e50": {
+   "title": "French tax office treats your renovated barn or ruin as a new build: how to defend your years of ownership and cut the capital gains tax",
+   "cat": "REGULATORY",
+   "query": "\"second home\" intitle:tax OR intitle:premium when:2d",
+   "lang": "en",
+   "date": "2026-12-25"
+  },
+  "2e0c0090c42f7b8f": {
+   "title": "Llorenç Galmés confronts irregular immigration and demands housing for Mallorcans in his agenda",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-25"
+  },
+  "ec42158fec0b1d95": {
+   "title": "Buying a property in Madrid remotely: seven checks before down payment",
+   "cat": "UPFUNNEL",
+   "query": "\"personal shopper inmobiliario\" when:2d",
+   "lang": "es",
+   "date": "2026-12-25"
   }
  },
  "votes": {}

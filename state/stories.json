@@ -2,9 +2,9 @@
  "golden-visa-value": {
   "label": "Golden Visa Investment Quality",
   "first_seen": "2026-08-25",
-  "count": 67,
-  "last_seen": "2026-12-23",
-  "last_headline": "Luxembourg Scraps a Golden Visa Almost Nobody Used"
+  "count": 68,
+  "last_seen": "2026-12-25",
+  "last_headline": "Greece Golden Visa: The 3 Property Tiers, the Single-Property Rule and the 5-Year Permit"
  },
  "portugal-algarve-capital": {
   "label": "Algarve/Portugal Capital Inflow",
@@ -16,9 +16,9 @@
  "neutral-layer-threat": {
   "label": "Who Owns the Advice Layer",
   "first_seen": "2026-08-25",
-  "count": 60,
-  "last_seen": "2026-12-24",
-  "last_headline": "Pacaso Splits Italian Villa into Eight Shares"
+  "count": 61,
+  "last_seen": "2026-12-25",
+  "last_headline": "Buying a property in Madrid remotely: seven checks before down payment"
  },
  "uk-tax-capital-exit": {
   "label": "UK Tax-Driven Capital Exodus",
@@ -408,9 +408,9 @@
  "balearic-resident-restriction": {
   "label": "Balearic Resident-Only Purchase Push",
   "first_seen": "2026-11-13",
-  "count": 4,
-  "last_seen": "2026-12-20",
-  "last_headline": "Housing starts rise in Spain and surge in the Balearics"
+  "count": 5,
+  "last_seen": "2026-12-25",
+  "last_headline": "Llorenç Galmés confronts irregular immigration and demands housing for Mallorcans in his agenda"
  },
  "balearic-rental-incentive": {
   "label": "Balearic Affordable-Rent Incentives",
@@ -509,5 +509,12 @@
   "count": 1,
   "last_seen": "2026-12-22",
   "last_headline": "Why the battle for agents is moving beyond the commission split"
+ },
+ "france-renovation-cgt": {
+  "label": "France Renovation Capital Gains Reclassification",
+  "first_seen": "2026-12-25",
+  "count": 1,
+  "last_seen": "2026-12-25",
+  "last_headline": "French tax office treats your renovated barn or ruin as a new build: how to defend your years of ownership and cut the capital gains tax"
  }
 }
