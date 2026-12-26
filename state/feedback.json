@@ -8,55 +8,6 @@
    "lang": "en",
    "date": "2026-11-27"
   },
-  "b9e50345a49becc1": {
-   "title": "Portugal's parliament approves Golden Visa changes under 2027 State Budget",
-   "cat": "REGULATORY",
-   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
-   "lang": "en",
-   "date": "2026-11-25"
-  },
-  "e22dc1cf2309b0d1": {
-   "title": "X-ray of a wealth tax on the verge of extinction",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-25"
-  },
-  "f2a5d8cc03edea82": {
-   "title": "Double council tax removing second homes in some areas",
-   "cat": "REGULATORY",
-   "query": "[feed] property_industry_eye",
-   "lang": "en",
-   "date": "2026-11-25"
-  },
-  "cd61fd67bb7ff7ab": {
-   "title": "New service offers international buyers source of funds consultation to avoid delays",
-   "cat": "UPFUNNEL",
-   "query": "\"international buyers\" Portugal OR Italy property when:2d",
-   "lang": "en",
-   "date": "2026-11-25"
-  },
-  "b1a0585f53dc89a4": {
-   "title": "Housing in Lisbon: foreign investment falls to 2017 lows",
-   "cat": "DEMAND-FLOW",
-   "query": "\"compradores estrangeiros\" casa Portugal when:2d",
-   "lang": "pt",
-   "date": "2026-11-25"
-  },
-  "f1b4b259aad7c02d": {
-   "title": "Lisbon rents rose 76% as house prices climbed 27%",
-   "cat": "DEMAND-FLOW",
-   "query": "\"شراء عقار\" إسبانيا OR البرتغال OR اليونان OR إيطاليا when:2d",
-   "lang": "ar",
-   "date": "2026-11-25"
-  },
-  "0878af3d11ebcb74": {
-   "title": "What will happen to housing after the elections? These are the main parties' proposals",
-   "cat": "REGULATORY",
-   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
-   "lang": "es",
-   "date": "2026-11-25"
-  },
   "b98c3dfcd4a9a631": {
    "title": "Millions of second homes and holiday lets across Spain face steep new tax hikes starting from December",
    "cat": "REGULATORY",
@@ -1120,6 +1071,34 @@
    "query": "\"personal shopper inmobiliario\" when:2d",
    "lang": "es",
    "date": "2026-12-25"
+  },
+  "5325b104a0c8dff6": {
+   "title": "Clavijo shares Asián's doubts and maintains the route of limiting home purchases by zones",
+   "cat": "REGULATORY",
+   "query": "\"no residentes\" intitle:vivienda OR intitle:impuesto when:2d",
+   "lang": "es",
+   "date": "2026-12-26"
+  },
+  "ed0cfd797025d21f": {
+   "title": "Italy's Lower House Backs a €2 Million Exit Tax Threshold. What About Flat Tax Residents?",
+   "cat": "REGULATORY",
+   "query": "\"IMT\" OR \"IMI\" Portugal property tax when:2d",
+   "lang": "en",
+   "date": "2026-12-26"
+  },
+  "5bf9facac6515c7d": {
+   "title": "Portugal Golden Visa in 2027: The Fund Route Faces a New 70 Percent Test",
+   "cat": "REGULATORY",
+   "query": "intitle:\"golden visa\" Portugal OR Greece OR Spain OR Italy when:2d",
+   "lang": "en",
+   "date": "2026-12-26"
+  },
+  "b310c375ba8aea5a": {
+   "title": "Monaco leads luxury real estate appreciation in Europe and London goes against the trend",
+   "cat": "DEMAND-FLOW",
+   "query": "\"سوق العقارات\" إسبانيا OR البرتغال when:2d",
+   "lang": "ar",
+   "date": "2026-12-26"
   }
  },
  "votes": {}
